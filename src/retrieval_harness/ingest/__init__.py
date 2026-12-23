@@ -1,15 +1,8 @@
-"""Pinned Kubernetes docs snapshot constants + repo data paths for the ingest step."""
+"""Pinned Kubernetes docs snapshot constants for the ingest step."""
 
 from __future__ import annotations
 
-from pathlib import Path
-
-REPO_ROOT = Path(__file__).resolve().parents[3]
-
-DATA_DIR = REPO_ROOT / "data"
-RAW_DIR = DATA_DIR / "raw"
-PROCESSED_DIR = DATA_DIR / "processed"
-MANIFEST_DIR = DATA_DIR / "manifests"
+from ..paths import RAW_DIR
 
 # Pinned snapshot of https://github.com/kubernetes/website (tag -> commit).
 SOURCE_REPO = "https://github.com/kubernetes/website"

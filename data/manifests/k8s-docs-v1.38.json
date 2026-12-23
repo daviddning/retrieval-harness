@@ -10,7 +10,7 @@
   "max_words": 600,
   "overlap": 0.15
  },
- "chunks": 5211,
+ "chunks": 5198,
  "docs": [
   {
    "path": "_index.md",
@@ -456,7 +456,7 @@
    "path": "concepts/overview/kubernetes-api.md",
    "title": "The Kubernetes API",
    "content_type": "concept",
-   "words": 1723,
+   "words": 1721,
    "sha256": "12051903c398c11b0e126fa41081e11aadcabf0503b0d018b6778099bbb8ce8c",
    "url": "https://kubernetes.io/docs/concepts/overview/kubernetes-api/"
   },
@@ -936,7 +936,7 @@
    "path": "concepts/security/pod-security-standards.md",
    "title": "Pod Security Standards",
    "content_type": "concept",
-   "words": 1704,
+   "words": 1702,
    "sha256": "067981715908f96254e9ba9506014bc4ab6901f29b9754fe284877ccb62bd422",
    "url": "https://kubernetes.io/docs/concepts/security/pod-security-standards/"
   },
@@ -1816,7 +1816,7 @@
    "path": "contribute/review/for-approvers.md",
    "title": "Reviewing for approvers and reviewers",
    "content_type": "concept",
-   "words": 1795,
+   "words": 1797,
    "sha256": "184af5c4adfaa2fc0cde4f5b471d9d3da993bc5e34c618d392cd186dcbe4864c",
    "url": "https://kubernetes.io/docs/contribute/review/for-approvers/"
   },
@@ -2056,7 +2056,7 @@
    "path": "reference/access-authn-authz/psp-to-pod-security-standards.md",
    "title": "Mapping PodSecurityPolicies to Pod Security Standards",
    "content_type": "concept",
-   "words": 574,
+   "words": 572,
    "sha256": "5fecfb837d907a0da437b531dd1b424a2aedae1ef4394f6566e27ad25b3905a8",
    "url": "https://kubernetes.io/docs/reference/access-authn-authz/psp-to-pod-security-standards/"
   },
@@ -2064,7 +2064,7 @@
    "path": "reference/access-authn-authz/rbac.md",
    "title": "Using RBAC Authorization",
    "content_type": "concept",
-   "words": 6131,
+   "words": 6108,
    "sha256": "b120961b770f1cf2a5bd234a415b88c3676eae5a9ee21f4d3eaa62687fd7e88d",
    "url": "https://kubernetes.io/docs/reference/access-authn-authz/rbac/"
   },
@@ -6336,7 +6336,7 @@
    "path": "reference/command-line-tools-reference/kube-apiserver.md",
    "title": "kube-apiserver",
    "content_type": "tool-reference",
-   "words": 6043,
+   "words": 6033,
    "sha256": "163867b136fe8ece0209903d95464cc0a34e0446a865c4043fc8bb7a1b52dab2",
    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver/"
   },
@@ -6344,7 +6344,7 @@
    "path": "reference/command-line-tools-reference/kube-controller-manager.md",
    "title": "kube-controller-manager",
    "content_type": "tool-reference",
-   "words": 4770,
+   "words": 4760,
    "sha256": "4cc2a1f1b0a38090d0eed48d8571c4b97974027345bbf11322860708b67c35bf",
    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager/"
   },
@@ -6352,7 +6352,7 @@
    "path": "reference/command-line-tools-reference/kube-proxy.md",
    "title": "kube-proxy",
    "content_type": "tool-reference",
-   "words": 2418,
+   "words": 2408,
    "sha256": "1f488df4d6db1c1f1d696a5ab3d4ece57619f20e4c9b04887b384ade71a80900",
    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-proxy/"
   },
@@ -6360,7 +6360,7 @@
    "path": "reference/command-line-tools-reference/kube-scheduler.md",
    "title": "kube-scheduler",
    "content_type": "tool-reference",
-   "words": 2542,
+   "words": 2532,
    "sha256": "43d5c15955230d265ef31ab8f55b4ebc1db5451b60fbae9523109cee6d27dc13",
    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-scheduler/"
   },
@@ -6368,7 +6368,7 @@
    "path": "reference/command-line-tools-reference/kubelet.md",
    "title": "kubelet",
    "content_type": "tool-reference",
-   "words": 6424,
+   "words": 6414,
    "sha256": "41372e8e149063d8e10c7879d84765bef971ccc9a2297e16a5d20371f40f19b3",
    "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet/"
   },
@@ -7960,7 +7960,7 @@
    "path": "reference/instrumentation/metrics.md",
    "title": "Kubernetes Metrics Reference",
    "content_type": "reference",
-   "words": 18168,
+   "words": 15897,
    "sha256": "005f09077fb12bc4341b5986c29cc7dfe2d5d8963e6f5c3352c3024c121532b5",
    "url": "https://kubernetes.io/docs/reference/instrumentation/metrics/"
   },
@@ -8072,7 +8072,7 @@
    "path": "reference/kubectl/generated/kubectl.md",
    "title": "kubectl",
    "content_type": "tool-reference",
-   "words": 1030,
+   "words": 1020,
    "sha256": "9d5e771064398c0ab2f067585300ceb73358b38ccb68ecb30b3fd092b53f349d",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl/"
   },
@@ -8080,7 +8080,7 @@
    "path": "reference/kubectl/generated/kubectl_annotate/_index.md",
    "title": "kubectl annotate",
    "content_type": "tool-reference",
-   "words": 1131,
+   "words": 1111,
    "sha256": "7ed5fa4104437b919556fdee51feb7b262f773e4244f2eef9bb4a43c6eb53d99",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_annotate/"
   },
@@ -8088,7 +8088,7 @@
    "path": "reference/kubectl/generated/kubectl_api-resources/_index.md",
    "title": "kubectl api-resources",
    "content_type": "tool-reference",
-   "words": 747,
+   "words": 727,
    "sha256": "1572e54f8c62075a366edf3689da918a000f60c79f2dfa096b4554a3ea1228f5",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_api-resources/"
   },
@@ -8096,7 +8096,7 @@
    "path": "reference/kubectl/generated/kubectl_api-versions/_index.md",
    "title": "kubectl api-versions",
    "content_type": "tool-reference",
-   "words": 569,
+   "words": 549,
    "sha256": "fbdc9844418e2c141e56144055db0ae9bc94834c975526b38d3b65347595d918",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_api-versions/"
   },
@@ -8104,7 +8104,7 @@
    "path": "reference/kubectl/generated/kubectl_apply/_index.md",
    "title": "kubectl apply",
    "content_type": "tool-reference",
-   "words": 1405,
+   "words": 1385,
    "sha256": "54aa6dcca8493746c7d40252c4c4b05ea7b748e711b3986001f40d2a91da7bb0",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_apply/"
   },
@@ -8112,7 +8112,7 @@
    "path": "reference/kubectl/generated/kubectl_apply/kubectl_apply_edit-last-applied.md",
    "title": "kubectl apply edit-last-applied",
    "content_type": "tool-reference",
-   "words": 1046,
+   "words": 1026,
    "sha256": "aaed45a327edf504242d34493d46d23a3014b1d3a0370614724c7784f58c4a10",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_apply/kubectl_apply_edit-last-applied/"
   },
@@ -8120,7 +8120,7 @@
    "path": "reference/kubectl/generated/kubectl_apply/kubectl_apply_set-last-applied.md",
    "title": "kubectl apply set-last-applied",
    "content_type": "tool-reference",
-   "words": 807,
+   "words": 787,
    "sha256": "3e10753b2c34bbaf2d2b9dff92772f3a4c96c39b06a82cf921e8e6f75b44615a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_apply/kubectl_apply_set-last-applied/"
   },
@@ -8128,7 +8128,7 @@
    "path": "reference/kubectl/generated/kubectl_apply/kubectl_apply_view-last-applied.md",
    "title": "kubectl apply view-last-applied",
    "content_type": "tool-reference",
-   "words": 739,
+   "words": 719,
    "sha256": "a4972b7987f6ec6d0c6be67d4e0538c9e1b6615303cab9ea4554bbaed9558a7c",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_apply/kubectl_apply_view-last-applied/"
   },
@@ -8136,7 +8136,7 @@
    "path": "reference/kubectl/generated/kubectl_attach/_index.md",
    "title": "kubectl attach",
    "content_type": "tool-reference",
-   "words": 751,
+   "words": 731,
    "sha256": "b161d8ce4d6e0b2f825161bb1670f3773ebce913678786d0d783246d53e261f6",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_attach/"
   },
@@ -8144,7 +8144,7 @@
    "path": "reference/kubectl/generated/kubectl_auth/_index.md",
    "title": "kubectl auth",
    "content_type": "tool-reference",
-   "words": 587,
+   "words": 567,
    "sha256": "b9f6a672b7463e9637e0cb3f9635992fa015495474f4942618ed6b1d664a6a5a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_auth/"
   },
@@ -8152,7 +8152,7 @@
    "path": "reference/kubectl/generated/kubectl_auth/kubectl_auth_can-i.md",
    "title": "kubectl auth can-i",
    "content_type": "tool-reference",
-   "words": 838,
+   "words": 818,
    "sha256": "0363624bac062873565474a98562e5e160501a5f596a9b4139c89e9c1744350c",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_auth/kubectl_auth_can-i/"
   },
@@ -8160,7 +8160,7 @@
    "path": "reference/kubectl/generated/kubectl_auth/kubectl_auth_reconcile.md",
    "title": "kubectl auth reconcile",
    "content_type": "tool-reference",
-   "words": 845,
+   "words": 825,
    "sha256": "84c0957e1c2252a566fc798be58ce2a70ad9b3b752c2e6f52921e3a50ffdf905",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_auth/kubectl_auth_reconcile/"
   },
@@ -8168,7 +8168,7 @@
    "path": "reference/kubectl/generated/kubectl_auth/kubectl_auth_whoami.md",
    "title": "kubectl auth whoami",
    "content_type": "tool-reference",
-   "words": 694,
+   "words": 674,
    "sha256": "b0a3ad5aa08543201888041f6d19de1389a32acfa2c373a6dc596282b3957786",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_auth/kubectl_auth_whoami/"
   },
@@ -8176,7 +8176,7 @@
    "path": "reference/kubectl/generated/kubectl_autoscale/_index.md",
    "title": "kubectl autoscale",
    "content_type": "tool-reference",
-   "words": 1184,
+   "words": 1164,
    "sha256": "7beffa8b99a2d5a2a57b61065c2b69e8de0a5ddfef74798526bd400b2e2a0098",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_autoscale/"
   },
@@ -8184,7 +8184,7 @@
    "path": "reference/kubectl/generated/kubectl_certificate/_index.md",
    "title": "kubectl certificate",
    "content_type": "tool-reference",
-   "words": 568,
+   "words": 548,
    "sha256": "de894603c2ad1c5d05947d22b58b9483038382f24e806e09da7290f728a4c6b7",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_certificate/"
   },
@@ -8192,7 +8192,7 @@
    "path": "reference/kubectl/generated/kubectl_certificate/kubectl_certificate_approve.md",
    "title": "kubectl certificate approve",
    "content_type": "tool-reference",
-   "words": 792,
+   "words": 772,
    "sha256": "f658a0ebd3439ab6c22c0d93a15422e4927562e44cd491e60048fcbad8ec88b4",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_certificate/kubectl_certificate_approve/"
   },
@@ -8200,7 +8200,7 @@
    "path": "reference/kubectl/generated/kubectl_certificate/kubectl_certificate_deny.md",
    "title": "kubectl certificate deny",
    "content_type": "tool-reference",
-   "words": 748,
+   "words": 728,
    "sha256": "602afa7cd36657fd1a35e5dba32dcc021c6027db40806ec358f9e12620dd8d76",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_certificate/kubectl_certificate_deny/"
   },
@@ -8208,7 +8208,7 @@
    "path": "reference/kubectl/generated/kubectl_cluster-info/_index.md",
    "title": "kubectl cluster-info",
    "content_type": "tool-reference",
-   "words": 596,
+   "words": 576,
    "sha256": "0497714de4991bb1179be50a75f008a5af6e3177fd7453403bde306bf7466f32",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_cluster-info/"
   },
@@ -8216,7 +8216,7 @@
    "path": "reference/kubectl/generated/kubectl_cluster-info/kubectl_cluster-info_dump.md",
    "title": "kubectl cluster-info dump",
    "content_type": "tool-reference",
-   "words": 851,
+   "words": 831,
    "sha256": "53ae5768fa460719c80afd7f997784fde8c11a645f0fcda3f0e9cadb7c2518e2",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_cluster-info/kubectl_cluster-info_dump/"
   },
@@ -8224,7 +8224,7 @@
    "path": "reference/kubectl/generated/kubectl_completion/_index.md",
    "title": "kubectl completion",
    "content_type": "tool-reference",
-   "words": 906,
+   "words": 886,
    "sha256": "099e6c15f51ea2f0a4b254f2d93b943a6608f4b15d3c86c18514a4d79f5a18bc",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_completion/"
   },
@@ -8232,7 +8232,7 @@
    "path": "reference/kubectl/generated/kubectl_config/_index.md",
    "title": "kubectl config",
    "content_type": "tool-reference",
-   "words": 837,
+   "words": 817,
    "sha256": "c98756de6f3b5c0a7f7cafa9f8dab71697e2f46f884d7b614dde5f4de3ea4d10",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/"
   },
@@ -8240,7 +8240,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_current-context.md",
    "title": "kubectl config current-context",
    "content_type": "tool-reference",
-   "words": 553,
+   "words": 533,
    "sha256": "cf7217583a0ac1c3bfc6f7fa52e3fcaaae7dd943fd84fd9cd2fcd11b257b789a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_current-context/"
   },
@@ -8248,7 +8248,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_delete-cluster.md",
    "title": "kubectl config delete-cluster",
    "content_type": "tool-reference",
-   "words": 559,
+   "words": 539,
    "sha256": "9ae46e29d9e408db69b42567a3fd32e91af43989bb15178798d67aceb4d4f738",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_delete-cluster/"
   },
@@ -8256,7 +8256,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_delete-context.md",
    "title": "kubectl config delete-context",
    "content_type": "tool-reference",
-   "words": 562,
+   "words": 542,
    "sha256": "177d6298ca91f3791c86eb25ff193d2493754fc696c31d2844f8fbdf938781de",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_delete-context/"
   },
@@ -8264,7 +8264,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_delete-user.md",
    "title": "kubectl config delete-user",
    "content_type": "tool-reference",
-   "words": 559,
+   "words": 539,
    "sha256": "ecdb83c727beeea815e6dba9727a358145214028547108b0ad42e87bc90f59b4",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_delete-user/"
   },
@@ -8272,7 +8272,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_get-clusters.md",
    "title": "kubectl config get-clusters",
    "content_type": "tool-reference",
-   "words": 560,
+   "words": 540,
    "sha256": "b9b347b14379caa599f0702d1e60d41cb5752267dbb8aff9002107f4d147d3ed",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_get-clusters/"
   },
@@ -8280,7 +8280,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_get-contexts.md",
    "title": "kubectl config get-contexts",
    "content_type": "tool-reference",
-   "words": 601,
+   "words": 581,
    "sha256": "0f69126213bcbc1363fdb996d3c0cbd903a51cbe4a88b8b6b358d1370ad53736",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_get-contexts/"
   },
@@ -8288,7 +8288,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_get-users.md",
    "title": "kubectl config get-users",
    "content_type": "tool-reference",
-   "words": 560,
+   "words": 540,
    "sha256": "1b17d647b4815297757907177dfc8d8c8536531e7b6fdc3ec01185a559081c51",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_get-users/"
   },
@@ -8296,7 +8296,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_rename-context.md",
    "title": "kubectl config rename-context",
    "content_type": "tool-reference",
-   "words": 601,
+   "words": 581,
    "sha256": "b31f2b95f4229dea71b834a9994cf3167f44bdfc29c454774bc65b855520aab5",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_rename-context/"
   },
@@ -8304,7 +8304,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_set-cluster.md",
    "title": "kubectl config set-cluster",
    "content_type": "tool-reference",
-   "words": 637,
+   "words": 617,
    "sha256": "fdbabff718d471a6e8a7090a596951d86d6206110b49cac467555b48f495b50b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_set-cluster/"
   },
@@ -8312,7 +8312,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_set-context.md",
    "title": "kubectl config set-context",
    "content_type": "tool-reference",
-   "words": 593,
+   "words": 573,
    "sha256": "90ac13aae8ff1a3803a087094ac0108e49ad7022dc2bd7245d74a154d9fa1458",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_set-context/"
   },
@@ -8320,7 +8320,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_set-credentials.md",
    "title": "kubectl config set-credentials",
    "content_type": "tool-reference",
-   "words": 915,
+   "words": 895,
    "sha256": "109ee89f47dd5ff1675fcf5496bd6da0364137e01ee419d557ef85ab132ca40e",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_set-credentials/"
   },
@@ -8328,7 +8328,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_set.md",
    "title": "kubectl config set",
    "content_type": "tool-reference",
-   "words": 702,
+   "words": 682,
    "sha256": "0c9d002d0fbdcb9ec50cb1187aa5046335839aaf05877f53d31c2b34f0715b3a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_set/"
   },
@@ -8336,7 +8336,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_unset.md",
    "title": "kubectl config unset",
    "content_type": "tool-reference",
-   "words": 593,
+   "words": 573,
    "sha256": "1a1a8de6689741282afe15e3baa95a79ca2332e91adea4bfe83cdcdbc7853d30",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_unset/"
   },
@@ -8344,7 +8344,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_use-context.md",
    "title": "kubectl config use-context",
    "content_type": "tool-reference",
-   "words": 562,
+   "words": 542,
    "sha256": "ddcd754f7bbb1206157216ed4df01db805ac559215676396eb83061ae7d0225a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_use-context/"
   },
@@ -8352,7 +8352,7 @@
    "path": "reference/kubectl/generated/kubectl_config/kubectl_config_view.md",
    "title": "kubectl config view",
    "content_type": "tool-reference",
-   "words": 740,
+   "words": 720,
    "sha256": "b2a3e530642551d2fc41be53e65d0ca1c305e4cdc40a1dc0ba6f1b1f31b10f52",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_config/kubectl_config_view/"
   },
@@ -8360,7 +8360,7 @@
    "path": "reference/kubectl/generated/kubectl_cordon/_index.md",
    "title": "kubectl cordon",
    "content_type": "tool-reference",
-   "words": 627,
+   "words": 607,
    "sha256": "23d67b9f54a5d48f6e35ea93b263ae3c6b0865ab5df9cec15c6377b04e6625bc",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_cordon/"
   },
@@ -8368,7 +8368,7 @@
    "path": "reference/kubectl/generated/kubectl_cp/_index.md",
    "title": "kubectl cp",
    "content_type": "tool-reference",
-   "words": 808,
+   "words": 788,
    "sha256": "6e38b36e754337e0650614c58249e0f34ad912c7fb1506104ce4f2185de2ba1b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_cp/"
   },
@@ -8376,7 +8376,7 @@
    "path": "reference/kubectl/generated/kubectl_create/_index.md",
    "title": "kubectl create",
    "content_type": "tool-reference",
-   "words": 1236,
+   "words": 1216,
    "sha256": "ec31a5aa7f439fb4c949abc001876330914ae75637df02cbb8e5c92e95676032",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/"
   },
@@ -8384,7 +8384,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_clusterrole.md",
    "title": "kubectl create clusterrole",
    "content_type": "tool-reference",
-   "words": 1006,
+   "words": 986,
    "sha256": "fe0009eac58a487b1d280ffde14cc8b551f4f1be6e65c516eaeaf4015047e92b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_clusterrole/"
   },
@@ -8392,7 +8392,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_clusterrolebinding.md",
    "title": "kubectl create clusterrolebinding",
    "content_type": "tool-reference",
-   "words": 923,
+   "words": 903,
    "sha256": "4e2179b0c1a60dba9d4e529ebc39017cf58e764ad3fa9a382129615b11892fe0",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_clusterrolebinding/"
   },
@@ -8400,7 +8400,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_configmap.md",
    "title": "kubectl create configmap",
    "content_type": "tool-reference",
-   "words": 1117,
+   "words": 1097,
    "sha256": "558d2edd8fcc078b48ef044f8707c78e4690aa2f1c2aee3027518facf2362df4",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_configmap/"
   },
@@ -8408,7 +8408,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_cronjob.md",
    "title": "kubectl create cronjob",
    "content_type": "tool-reference",
-   "words": 912,
+   "words": 892,
    "sha256": "1ff1d10196baf63b953081de4e275b8f3d9c72cceec795c47f64cc2b66fe39ed",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_cronjob/"
   },
@@ -8416,7 +8416,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_deployment.md",
    "title": "kubectl create deployment",
    "content_type": "tool-reference",
-   "words": 968,
+   "words": 948,
    "sha256": "ce9036b3c503673940be4e9c28a2ea8a9d258e92ca42f9bb0ee7d29496e2230e",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_deployment/"
   },
@@ -8424,7 +8424,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_ingress.md",
    "title": "kubectl create ingress",
    "content_type": "tool-reference",
-   "words": 1064,
+   "words": 1044,
    "sha256": "c734bcb2c5ab6f308473ad99544f009a0bb835d17c1313ab8eccbd7d9b9a52f9",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_ingress/"
   },
@@ -8432,7 +8432,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_job.md",
    "title": "kubectl create job",
    "content_type": "tool-reference",
-   "words": 901,
+   "words": 881,
    "sha256": "43c62c2f673142a2f520b076ea97591420cd93599c4f29b3baa64566bfd83f11",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_job/"
   },
@@ -8440,7 +8440,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_namespace.md",
    "title": "kubectl create namespace",
    "content_type": "tool-reference",
-   "words": 846,
+   "words": 826,
    "sha256": "0693874e5e6b51f2faf17df34a623961f626cb342a7b706410ddb6b0f21040d3",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_namespace/"
   },
@@ -8448,7 +8448,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_poddisruptionbudget.md",
    "title": "kubectl create poddisruptionbudget",
    "content_type": "tool-reference",
-   "words": 969,
+   "words": 949,
    "sha256": "9cc7e8737c2fa8cd73393439c695b791df467f822014a4f33fe092841781d5b6",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_poddisruptionbudget/"
   },
@@ -8456,7 +8456,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_priorityclass.md",
    "title": "kubectl create priorityclass",
    "content_type": "tool-reference",
-   "words": 959,
+   "words": 939,
    "sha256": "48c936eeb2c2c3157e839a8cffe4ec3b30efe4e95596edce25949221f636be0e",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_priorityclass/"
   },
@@ -8464,7 +8464,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_quota.md",
    "title": "kubectl create quota",
    "content_type": "tool-reference",
-   "words": 903,
+   "words": 883,
    "sha256": "46185b0e23d88065789806df33ff1563ad02e6a58be0c75075fecc9337f75f37",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_quota/"
   },
@@ -8472,7 +8472,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_role.md",
    "title": "kubectl create role",
    "content_type": "tool-reference",
-   "words": 951,
+   "words": 931,
    "sha256": "dc0893df8c78e4c23b438af3365fe40b01fe2af3b9c6a527c25269c062ffdaf8",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_role/"
   },
@@ -8480,7 +8480,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_rolebinding.md",
    "title": "kubectl create rolebinding",
    "content_type": "tool-reference",
-   "words": 950,
+   "words": 930,
    "sha256": "7c508d8a034608bc02a2356cd39ccb77fab5e1a9ff08e5954f0cea19bf5746a9",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_rolebinding/"
   },
@@ -8488,7 +8488,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_secret.md",
    "title": "kubectl create secret",
    "content_type": "tool-reference",
-   "words": 632,
+   "words": 612,
    "sha256": "bd03060f7a99201463ef38ed55b498df7dd51c1fb079cb2672b5b764d26a93c7",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_secret/"
   },
@@ -8496,7 +8496,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_secret_docker-registry.md",
    "title": "kubectl create secret docker-registry",
    "content_type": "tool-reference",
-   "words": 1098,
+   "words": 1078,
    "sha256": "ae1a08d1632edd1785a31910f713ea1a1a602af531e936a99657ef7fdbd224e7",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_secret_docker-registry/"
   },
@@ -8504,7 +8504,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_secret_generic.md",
    "title": "kubectl create secret generic",
    "content_type": "tool-reference",
-   "words": 1151,
+   "words": 1131,
    "sha256": "82e560beb8ab07854bc528a996092baeb8ee2558d72809cc7360e575c7638f72",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_secret_generic/"
   },
@@ -8512,7 +8512,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_secret_tls.md",
    "title": "kubectl create secret tls",
    "content_type": "tool-reference",
-   "words": 913,
+   "words": 893,
    "sha256": "0cf8f2a2f2a2ba7875894e747a1ebcd8af34f773bd2f8ed3c25eac03c1436a9b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_secret_tls/"
   },
@@ -8520,7 +8520,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_service.md",
    "title": "kubectl create service",
    "content_type": "tool-reference",
-   "words": 597,
+   "words": 577,
    "sha256": "9a0a9f7132752a2819272866e399d6e59d08fea0aa1c30579f9e2680fa471174",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_service/"
   },
@@ -8528,7 +8528,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_service_clusterip.md",
    "title": "kubectl create service clusterip",
    "content_type": "tool-reference",
-   "words": 895,
+   "words": 875,
    "sha256": "01c1b9b0a539faf099dca4d70c7a9bf9e2f1ffda17115d109ff4740fec65befd",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_service_clusterip/"
   },
@@ -8536,7 +8536,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_service_externalname.md",
    "title": "kubectl create service externalname",
    "content_type": "tool-reference",
-   "words": 899,
+   "words": 879,
    "sha256": "6262b48bfb6d6ee4125a678de1c0b6302c8208713b6dcc601923882aef45b7e2",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_service_externalname/"
   },
@@ -8544,7 +8544,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_service_loadbalancer.md",
    "title": "kubectl create service loadbalancer",
    "content_type": "tool-reference",
-   "words": 861,
+   "words": 841,
    "sha256": "dd73ea270005aa9784124efea2b9604584dfb6a65c7e71f8143ab2763a7b3d7c",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_service_loadbalancer/"
   },
@@ -8552,7 +8552,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_service_nodeport.md",
    "title": "kubectl create service nodeport",
    "content_type": "tool-reference",
-   "words": 876,
+   "words": 856,
    "sha256": "cda2da2e85cfe8b89367055c935d82f56c6662081c08f69694648cb897ca3dde",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_service_nodeport/"
   },
@@ -8560,7 +8560,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_serviceaccount.md",
    "title": "kubectl create serviceaccount",
    "content_type": "tool-reference",
-   "words": 848,
+   "words": 828,
    "sha256": "394fe8a9fac0e2807d964260b5cd895fec2ce6cce81d28091dbd2c2f99e6d4f8",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_serviceaccount/"
   },
@@ -8568,7 +8568,7 @@
    "path": "reference/kubectl/generated/kubectl_create/kubectl_create_token.md",
    "title": "kubectl create token",
    "content_type": "tool-reference",
-   "words": 903,
+   "words": 883,
    "sha256": "836547f0d63a39159fea95de3e0697d709e9ff64958d1669e4483e18b99f39f1",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_create/kubectl_create_token/"
   },
@@ -8576,7 +8576,7 @@
    "path": "reference/kubectl/generated/kubectl_debug/_index.md",
    "title": "kubectl debug",
    "content_type": "tool-reference",
-   "words": 1251,
+   "words": 1231,
    "sha256": "2fdd0665fb859044904119a12cd8c6ba09d29d69aa6a2b07d6236d920ffbf329",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_debug/"
   },
@@ -8584,7 +8584,7 @@
    "path": "reference/kubectl/generated/kubectl_delete/_index.md",
    "title": "kubectl delete",
    "content_type": "tool-reference",
-   "words": 1456,
+   "words": 1436,
    "sha256": "58c5127110d759fba5dc90d827b63a4d1ce35d398d615825539d06c346418e2d",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_delete/"
   },
@@ -8592,7 +8592,7 @@
    "path": "reference/kubectl/generated/kubectl_describe/_index.md",
    "title": "kubectl describe",
    "content_type": "tool-reference",
-   "words": 885,
+   "words": 865,
    "sha256": "7a0771a09947fa474d965ea3cb3e18f8bbad409b7e120dcd913afc9074cdb5ff",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_describe/"
   },
@@ -8600,7 +8600,7 @@
    "path": "reference/kubectl/generated/kubectl_diff/_index.md",
    "title": "kubectl diff",
    "content_type": "tool-reference",
-   "words": 894,
+   "words": 874,
    "sha256": "58db1f4eb6751db06123a2357ea14125b05cc16fdb7b37a8c8564014037af17b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_diff/"
   },
@@ -8608,7 +8608,7 @@
    "path": "reference/kubectl/generated/kubectl_drain/_index.md",
    "title": "kubectl drain",
    "content_type": "tool-reference",
-   "words": 1025,
+   "words": 1005,
    "sha256": "4206a2bfe2b556692a63f1ae41dd60928ac1b42a473ba8ff12c4e54f28c12128",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_drain/"
   },
@@ -8616,7 +8616,7 @@
    "path": "reference/kubectl/generated/kubectl_edit/_index.md",
    "title": "kubectl edit",
    "content_type": "tool-reference",
-   "words": 1207,
+   "words": 1187,
    "sha256": "161cf919fe196d5f77957a713e9dd83908a91ad48532318f7c5a3b6a28eb9a78",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_edit/"
   },
@@ -8624,7 +8624,7 @@
    "path": "reference/kubectl/generated/kubectl_events/_index.md",
    "title": "kubectl events",
    "content_type": "tool-reference",
-   "words": 825,
+   "words": 805,
    "sha256": "f4699128632b620d5ab97d183952360c37b5687cfef45ece06236d3943b47a8b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_events/"
   },
@@ -8632,7 +8632,7 @@
    "path": "reference/kubectl/generated/kubectl_exec/_index.md",
    "title": "kubectl exec",
    "content_type": "tool-reference",
-   "words": 871,
+   "words": 851,
    "sha256": "aa9e490de675e302cd6c3c1302401c755f077e1c29f214d6cce4143c16e3e115",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_exec/"
   },
@@ -8640,7 +8640,7 @@
    "path": "reference/kubectl/generated/kubectl_explain/_index.md",
    "title": "kubectl explain",
    "content_type": "tool-reference",
-   "words": 748,
+   "words": 728,
    "sha256": "35a49a5a53ba06013c346f997ef363147fa2f99f5b9cac10aceb68311aaec1a5",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_explain/"
   },
@@ -8648,7 +8648,7 @@
    "path": "reference/kubectl/generated/kubectl_expose/_index.md",
    "title": "kubectl expose",
    "content_type": "tool-reference",
-   "words": 1387,
+   "words": 1367,
    "sha256": "5dfe0ad1130576e7870c54a01357a2336ebef0f6f506980ac92078bc29350417",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_expose/"
   },
@@ -8656,7 +8656,7 @@
    "path": "reference/kubectl/generated/kubectl_get/_index.md",
    "title": "kubectl get",
    "content_type": "tool-reference",
-   "words": 1372,
+   "words": 1352,
    "sha256": "27f42f0d9df884503ca852c3b0902ac4888c5011b22a482fa8d90cc5db94d46f",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_get/"
   },
@@ -8664,7 +8664,7 @@
    "path": "reference/kubectl/generated/kubectl_kuberc/_index.md",
    "title": "kubectl kuberc",
    "content_type": "tool-reference",
-   "words": 632,
+   "words": 612,
    "sha256": "92d34c7a60ee8d4ca50a8ea0f021c32d15db941451d7902e9fc98996117ce196",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_kuberc/"
   },
@@ -8672,7 +8672,7 @@
    "path": "reference/kubectl/generated/kubectl_kuberc/kubectl_kuberc_set.md",
    "title": "kubectl kuberc set",
    "content_type": "tool-reference",
-   "words": 848,
+   "words": 828,
    "sha256": "587436e68405df4c618b33f02f3366c42bc716af46a5242b10cf67ba1a694f1d",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_kuberc/kubectl_kuberc_set/"
   },
@@ -8680,7 +8680,7 @@
    "path": "reference/kubectl/generated/kubectl_kuberc/kubectl_kuberc_view.md",
    "title": "kubectl kuberc view",
    "content_type": "tool-reference",
-   "words": 682,
+   "words": 662,
    "sha256": "261f3b3d473cdc33a350952a3171c57a242c580ef2a56ef32930950bc47a0055",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_kuberc/kubectl_kuberc_view/"
   },
@@ -8688,7 +8688,7 @@
    "path": "reference/kubectl/generated/kubectl_kustomize/_index.md",
    "title": "kubectl kustomize",
    "content_type": "tool-reference",
-   "words": 782,
+   "words": 762,
    "sha256": "3b6d4849b8b3a7b987f22e686581f773cd96c7ab2728d2614eaa1882e8840335",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_kustomize/"
   },
@@ -8696,7 +8696,7 @@
    "path": "reference/kubectl/generated/kubectl_label/_index.md",
    "title": "kubectl label",
    "content_type": "tool-reference",
-   "words": 1105,
+   "words": 1085,
    "sha256": "4aa3729d39573143f53fdd5e26d6916ee67abbd49a13e41243e5fe575896b5cc",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_label/"
   },
@@ -8704,7 +8704,7 @@
    "path": "reference/kubectl/generated/kubectl_logs/_index.md",
    "title": "kubectl logs",
    "content_type": "tool-reference",
-   "words": 1210,
+   "words": 1190,
    "sha256": "204e17cb15ff40d1c3f4eb7f4415f925bc2c118022b0c657224a0de4bbbb5b1a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_logs/"
   },
@@ -8712,7 +8712,7 @@
    "path": "reference/kubectl/generated/kubectl_options/_index.md",
    "title": "kubectl options",
    "content_type": "tool-reference",
-   "words": 567,
+   "words": 547,
    "sha256": "28119a081713ba5d726a59200b9ecc3c3c88110e7d52412f9d01d136eebe802f",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_options/"
   },
@@ -8720,7 +8720,7 @@
    "path": "reference/kubectl/generated/kubectl_patch/_index.md",
    "title": "kubectl patch",
    "content_type": "tool-reference",
-   "words": 989,
+   "words": 969,
    "sha256": "d8a3abce6fa67f08faefa12e821505124b19c898448b1ded6159ce607e694041",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_patch/"
   },
@@ -8728,7 +8728,7 @@
    "path": "reference/kubectl/generated/kubectl_plugin/_index.md",
    "title": "kubectl plugin",
    "content_type": "tool-reference",
-   "words": 640,
+   "words": 620,
    "sha256": "af1e74d1110c9693269073cc428e787d29dab88f29ac02431f9a696546aa512a",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_plugin/"
   },
@@ -8736,7 +8736,7 @@
    "path": "reference/kubectl/generated/kubectl_plugin/kubectl_plugin_list.md",
    "title": "kubectl plugin list",
    "content_type": "tool-reference",
-   "words": 630,
+   "words": 610,
    "sha256": "879c3ac5598833c76f706492418b6c9a50d8dc03164baee1a3ae23031f2ba6bb",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_plugin/kubectl_plugin_list/"
   },
@@ -8744,7 +8744,7 @@
    "path": "reference/kubectl/generated/kubectl_port-forward/_index.md",
    "title": "kubectl port-forward",
    "content_type": "tool-reference",
-   "words": 836,
+   "words": 816,
    "sha256": "ea724b07881c581fe57d6a9dc921470c42230bce417d8af5e9b4d08e09411f97",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_port-forward/"
   },
@@ -8752,7 +8752,7 @@
    "path": "reference/kubectl/generated/kubectl_proxy/_index.md",
    "title": "kubectl proxy",
    "content_type": "tool-reference",
-   "words": 971,
+   "words": 951,
    "sha256": "1be1740a6f004d46d06eb30341c003021eb94427d211264b7626d35d1f6cdfa5",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_proxy/"
   },
@@ -8760,7 +8760,7 @@
    "path": "reference/kubectl/generated/kubectl_replace/_index.md",
    "title": "kubectl replace",
    "content_type": "tool-reference",
-   "words": 1159,
+   "words": 1139,
    "sha256": "e9aa37e610668ec5587f965e70ca234e3745595951cf524717b7d78386908b89",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_replace/"
   },
@@ -8768,7 +8768,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/_index.md",
    "title": "kubectl rollout",
    "content_type": "tool-reference",
-   "words": 665,
+   "words": 645,
    "sha256": "e46c566c2d866bd121169f96d4cfe05be1716a12ced7718aa327eb186161618f",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/"
   },
@@ -8776,7 +8776,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_history.md",
    "title": "kubectl rollout history",
    "content_type": "tool-reference",
-   "words": 774,
+   "words": 754,
    "sha256": "7e84c22c9a95bf86ddba083504d484e9d0e33523f5b15275841b2a115a7cd6b4",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_history/"
   },
@@ -8784,7 +8784,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_pause.md",
    "title": "kubectl rollout pause",
    "content_type": "tool-reference",
-   "words": 811,
+   "words": 791,
    "sha256": "91ad1945f8d1aa369dcc54577a978fc4b13ec08a9687b80f3da478d53b42d143",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_pause/"
   },
@@ -8792,7 +8792,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_restart.md",
    "title": "kubectl rollout restart",
    "content_type": "tool-reference",
-   "words": 792,
+   "words": 772,
    "sha256": "84da20274c18d1098c1bd8163bac44a2941b5b871c80c4704b56d44d77a772e6",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_restart/"
   },
@@ -8800,7 +8800,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_resume.md",
    "title": "kubectl rollout resume",
    "content_type": "tool-reference",
-   "words": 781,
+   "words": 761,
    "sha256": "2e696b49d875c090dfc49c15b6b5b2ebed38066b03754da28312fe8233fd9360",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_resume/"
   },
@@ -8808,7 +8808,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_status.md",
    "title": "kubectl rollout status",
    "content_type": "tool-reference",
-   "words": 801,
+   "words": 781,
    "sha256": "cf98e0d2a4ab9d9a99a5112b7fb78ad3f98fbdd8833e81239567e1c3aa246800",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_status/"
   },
@@ -8816,7 +8816,7 @@
    "path": "reference/kubectl/generated/kubectl_rollout/kubectl_rollout_undo.md",
    "title": "kubectl rollout undo",
    "content_type": "tool-reference",
-   "words": 822,
+   "words": 802,
    "sha256": "4429318869fc6e503453ee291e529d4f3fcfd37a7978f97cfbe44bbe5e0edf1b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/kubectl_rollout_undo/"
   },
@@ -8824,7 +8824,7 @@
    "path": "reference/kubectl/generated/kubectl_run/_index.md",
    "title": "kubectl run",
    "content_type": "tool-reference",
-   "words": 1483,
+   "words": 1463,
    "sha256": "0a189a3935567293b772c32d518769c0df113449a6a1212f9b93cc3105b7dbcb",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_run/"
   },
@@ -8832,7 +8832,7 @@
    "path": "reference/kubectl/generated/kubectl_scale/_index.md",
    "title": "kubectl scale",
    "content_type": "tool-reference",
-   "words": 1005,
+   "words": 985,
    "sha256": "fd5c2dd85f89ebeeacabf5ccf93ff5749f9f3b917fa3c2fedaa4f681b250b5a0",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_scale/"
   },
@@ -8840,7 +8840,7 @@
    "path": "reference/kubectl/generated/kubectl_set/_index.md",
    "title": "kubectl set",
    "content_type": "tool-reference",
-   "words": 638,
+   "words": 618,
    "sha256": "af17002093593e0b955178d490f60146da722c34ce910de2753b5e2df681b24e",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/"
   },
@@ -8848,7 +8848,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_env.md",
    "title": "kubectl set env",
    "content_type": "tool-reference",
-   "words": 1229,
+   "words": 1209,
    "sha256": "7a740e122e88f7b532872c9184aa59baf5e18ac489b49f59e20fcacca3c23553",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_env/"
   },
@@ -8856,7 +8856,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_image.md",
    "title": "kubectl set image",
    "content_type": "tool-reference",
-   "words": 916,
+   "words": 896,
    "sha256": "8b860f348cd9b49534bee67fbbca46340f3eb848bb7529b7ef0b8f826d477737",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_image/"
   },
@@ -8864,7 +8864,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_resources.md",
    "title": "kubectl set resources",
    "content_type": "tool-reference",
-   "words": 1053,
+   "words": 1033,
    "sha256": "83d6d2affc9277321ed9ed3acefc2b5d8bb9c5752baa8c079f052e7785f84577",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_resources/"
   },
@@ -8872,7 +8872,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_selector.md",
    "title": "kubectl set selector",
    "content_type": "tool-reference",
-   "words": 911,
+   "words": 891,
    "sha256": "ab0ffce8bd1c4b704d2619ce4d41f5ec850c5dd6fd175ad7ce8c86f32d1e4728",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_selector/"
   },
@@ -8880,7 +8880,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_serviceaccount.md",
    "title": "kubectl set serviceaccount",
    "content_type": "tool-reference",
-   "words": 847,
+   "words": 827,
    "sha256": "bf5df42b75ac6942371835c5126f0217a7ef4ce3c2424c90bc70d2d15f3adbcc",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_serviceaccount/"
   },
@@ -8888,7 +8888,7 @@
    "path": "reference/kubectl/generated/kubectl_set/kubectl_set_subject.md",
    "title": "kubectl set subject",
    "content_type": "tool-reference",
-   "words": 908,
+   "words": 888,
    "sha256": "abcf010ded1cabdfef89643165c65ebcff70480ea9fa1de574fa480ef367d8e9",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_set/kubectl_set_subject/"
   },
@@ -8896,7 +8896,7 @@
    "path": "reference/kubectl/generated/kubectl_taint/_index.md",
    "title": "kubectl taint",
    "content_type": "tool-reference",
-   "words": 1066,
+   "words": 1046,
    "sha256": "f0bdf50f194595b0624b81c1465a3eb089473ae50641a23e0d09a0853ed5738b",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_taint/"
   },
@@ -8904,7 +8904,7 @@
    "path": "reference/kubectl/generated/kubectl_top/_index.md",
    "title": "kubectl top",
    "content_type": "tool-reference",
-   "words": 786,
+   "words": 766,
    "sha256": "cc543e3b282e0363103fe42119a1b98011f25f62fd75feb17bbff499355fe925",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_top/"
   },
@@ -8912,7 +8912,7 @@
    "path": "reference/kubectl/generated/kubectl_top/kubectl_top_node.md",
    "title": "kubectl top node",
    "content_type": "tool-reference",
-   "words": 681,
+   "words": 661,
    "sha256": "89b73e72a0def90c35b4bbfa63558c0af5e49e9dbfc1a81ec05df6b1957b3107",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_top/kubectl_top_node/"
   },
@@ -8920,7 +8920,7 @@
    "path": "reference/kubectl/generated/kubectl_top/kubectl_top_pod.md",
    "title": "kubectl top pod",
    "content_type": "tool-reference",
-   "words": 793,
+   "words": 773,
    "sha256": "81e2ee17218ffb8882ff47d30783bd19ee976657ca3ae0f22cc7408c70dd6e5d",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_top/kubectl_top_pod/"
   },
@@ -8928,7 +8928,7 @@
    "path": "reference/kubectl/generated/kubectl_uncordon/_index.md",
    "title": "kubectl uncordon",
    "content_type": "tool-reference",
-   "words": 627,
+   "words": 607,
    "sha256": "14d130896816f97b0229cfc3e72d78d42523d952ae0cf0d78461a0d7912eb249",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_uncordon/"
   },
@@ -8936,7 +8936,7 @@
    "path": "reference/kubectl/generated/kubectl_version/_index.md",
    "title": "kubectl version",
    "content_type": "tool-reference",
-   "words": 593,
+   "words": 573,
    "sha256": "ad7017bfe50c4e60f17554a24039891acfabeaf850b2b692340e25b2a0974176",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_version/"
   },
@@ -8944,7 +8944,7 @@
    "path": "reference/kubectl/generated/kubectl_wait/_index.md",
    "title": "kubectl wait",
    "content_type": "tool-reference",
-   "words": 1153,
+   "words": 1133,
    "sha256": "961005eb3c6ee39c0b5428572ba6a55f250a1d5b11617e87f85909f8a77a3db6",
    "url": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_wait/"
   },
@@ -8976,7 +8976,7 @@
    "path": "reference/kubectl/kubectl.md",
    "title": "kubectl",
    "content_type": "tool-reference",
-   "words": 1243,
+   "words": 1223,
    "sha256": "0460d18b9b13cd1378849db2e44d8d51de601dbac5465a303ec8939e81ae6fb0",
    "url": "https://kubernetes.io/docs/reference/kubectl/kubectl/"
   },
@@ -10560,7 +10560,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm.md",
    "title": "Kubeadm",
    "content_type": "",
-   "words": 143,
+   "words": 133,
    "sha256": "e20b02fd38d6e803f9e2188c6b3117e332e6935a9b6cd0fa2ec0b0632507240c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm/"
   },
@@ -10568,7 +10568,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/_index.md",
    "title": "Kubeadm_Certs",
    "content_type": "",
-   "words": 68,
+   "words": 48,
    "sha256": "aab94d2deb6b7593411e7d8ed8d02024200e422f95d95ed6002d7437d9c549e6",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/"
   },
@@ -10576,7 +10576,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_certificate-key.md",
    "title": "Kubeadm_Certs_Certificate Key",
    "content_type": "",
-   "words": 105,
+   "words": 85,
    "sha256": "efbf6a83a86a3489eab649fd93e2901e0051a8bf7452919ff0a228098283baf7",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_certificate-key/"
   },
@@ -10584,7 +10584,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_check-expiration.md",
    "title": "Kubeadm_Certs_Check Expiration",
    "content_type": "",
-   "words": 193,
+   "words": 173,
    "sha256": "6620eb9f42303f040f5719fd0dcda5f8eb16c1453300ae81d21cd587d7d975b4",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_check-expiration/"
   },
@@ -10592,7 +10592,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_generate-csr.md",
    "title": "Kubeadm_Certs_Generate Csr",
    "content_type": "",
-   "words": 250,
+   "words": 230,
    "sha256": "62801f76ae1bd36411b751fb546ecaef7dbe9ded83c12d48e077423b6f7283eb",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_generate-csr/"
   },
@@ -10600,7 +10600,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew.md",
    "title": "Kubeadm_Certs_Renew",
    "content_type": "",
-   "words": 69,
+   "words": 49,
    "sha256": "acce3c07996626bd09280e0f1846731116d963eead6fb16416d71f4c2be9f730",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew/"
   },
@@ -10608,7 +10608,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_admin.conf.md",
    "title": "Kubeadm_Certs_Renew_Admin.Conf",
    "content_type": "",
-   "words": 229,
+   "words": 209,
    "sha256": "6e4252c611a27319fb9edd0ffc2640777b9cd2bf2341b4f5f9a7bf320f8a7759",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_admin.conf/"
   },
@@ -10616,7 +10616,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_all.md",
    "title": "Kubeadm_Certs_Renew_All",
    "content_type": "",
-   "words": 150,
+   "words": 130,
    "sha256": "403060c500d23908df1b593f801ab8e8b4067187746e097994a76ab3191b2d31",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_all/"
   },
@@ -10624,7 +10624,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver-etcd-client.md",
    "title": "Kubeadm_Certs_Renew_Apiserver Etcd Client",
    "content_type": "",
-   "words": 221,
+   "words": 201,
    "sha256": "d3601a9eebda5c7a3c1d4501554f2b32976a538d7087705fbcf0199af963c20e",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver-etcd-client/"
   },
@@ -10632,7 +10632,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver-kubelet-client.md",
    "title": "Kubeadm_Certs_Renew_Apiserver Kubelet Client",
    "content_type": "",
-   "words": 223,
+   "words": 203,
    "sha256": "7c323e9de2d6f47b238cd654be0e3a6749a7f129b8d2fb24a405167aa9774ed7",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver-kubelet-client/"
   },
@@ -10640,7 +10640,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver.md",
    "title": "Kubeadm_Certs_Renew_Apiserver",
    "content_type": "",
-   "words": 220,
+   "words": 200,
    "sha256": "f489f4d9db0ed6cb60ae69e68653ee6bda9ca8cfcb5740eea870ec6ecda7b8db",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_apiserver/"
   },
@@ -10648,7 +10648,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_controller-manager.conf.md",
    "title": "Kubeadm_Certs_Renew_Controller Manager.Conf",
    "content_type": "",
-   "words": 226,
+   "words": 206,
    "sha256": "27593df55ffe3836b15549e09cde998044e84cd6594ce2b1034e0fb902096aff",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_controller-manager.conf/"
   },
@@ -10656,7 +10656,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-healthcheck-client.md",
    "title": "Kubeadm_Certs_Renew_Etcd Healthcheck Client",
    "content_type": "",
-   "words": 221,
+   "words": 201,
    "sha256": "6b394007fc3562647fe88fc1a7db6e8f7204f86c4a1b2f79c26d37a19dec56a8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-healthcheck-client/"
   },
@@ -10664,7 +10664,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-peer.md",
    "title": "Kubeadm_Certs_Renew_Etcd Peer",
    "content_type": "",
-   "words": 223,
+   "words": 203,
    "sha256": "9c0326d33aa2a958f2d3448544bd9bd982dc1ba096617d4136f14423a37c49fe",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-peer/"
   },
@@ -10672,7 +10672,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-server.md",
    "title": "Kubeadm_Certs_Renew_Etcd Server",
    "content_type": "",
-   "words": 218,
+   "words": 198,
    "sha256": "222829847d82d94069ba43761602d31d53ae1131b7394988fd5260b02da2c98b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_etcd-server/"
   },
@@ -10680,7 +10680,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_front-proxy-client.md",
    "title": "Kubeadm_Certs_Renew_Front Proxy Client",
    "content_type": "",
-   "words": 220,
+   "words": 200,
    "sha256": "8bbcca79eebecfbfb8d47f6d5d3f32ae2755eb2ab8e3c6bdf06ab544b016a07b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_front-proxy-client/"
   },
@@ -10688,7 +10688,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_scheduler.conf.md",
    "title": "Kubeadm_Certs_Renew_Scheduler.Conf",
    "content_type": "",
-   "words": 226,
+   "words": 206,
    "sha256": "b11440aed91c2cfee66ded44312085e578fe4cae049e2dc1f2559ebff00cf0b2",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_scheduler.conf/"
   },
@@ -10696,7 +10696,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_super-admin.conf.md",
    "title": "Kubeadm_Certs_Renew_Super Admin.Conf",
    "content_type": "",
-   "words": 223,
+   "words": 203,
    "sha256": "42c85454d60ad6e364b4748f7117933eecc8acd2c2dd8189595c8e500a7c5a93",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_certs/kubeadm_certs_renew_super-admin.conf/"
   },
@@ -10704,7 +10704,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_completion/_index.md",
    "title": "Install bash completion on a Mac using homebrew",
    "content_type": "",
-   "words": 256,
+   "words": 236,
    "sha256": "4d78b5a4c13308ecc8b0727688b47611c882294623da4f07ccb5c3703bb9b12a",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_completion/"
   },
@@ -10712,7 +10712,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/_index.md",
    "title": "Kubeadm_Config",
    "content_type": "",
-   "words": 180,
+   "words": 160,
    "sha256": "27d2f42eb5aa232cecaf42bcb94767da51fde61b9bbf54724d19f59785717667",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/"
   },
@@ -10720,7 +10720,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images.md",
    "title": "Kubeadm_Config_Images",
    "content_type": "",
-   "words": 104,
+   "words": 84,
    "sha256": "7775cde8eb617042c4a5e74e27ef06f2d09c87f968366242e56834a620d7a546",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images/"
   },
@@ -10728,7 +10728,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images_list.md",
    "title": "Kubeadm_Config_Images_List",
    "content_type": "",
-   "words": 235,
+   "words": 215,
    "sha256": "eb8a93836db786cc27450a7419f15716abf295c5e83276842aab9c096ee18873",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images_list/"
   },
@@ -10736,7 +10736,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images_pull.md",
    "title": "Kubeadm_Config_Images_Pull",
    "content_type": "",
-   "words": 200,
+   "words": 180,
    "sha256": "558db8615dbf5d619fad4e6c7789f20a36245b246134a93c54270f8e58f8e73f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_images_pull/"
   },
@@ -10744,7 +10744,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_migrate.md",
    "title": "Kubeadm_Config_Migrate",
    "content_type": "",
-   "words": 287,
+   "words": 267,
    "sha256": "65b99328a972829c2893de2e8c1669d2f5654505e10ffaaa2169f142625b138e",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_migrate/"
   },
@@ -10752,7 +10752,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print.md",
    "title": "Kubeadm_Config_Print",
    "content_type": "",
-   "words": 110,
+   "words": 90,
    "sha256": "0f1829f8e93e5fd3e1c313fd0af9d91d7b4ad48cd6a67d72635165e47da607c6",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print/"
   },
@@ -10760,7 +10760,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_init-defaults.md",
    "title": "Kubeadm_Config_Print_Init Defaults",
    "content_type": "",
-   "words": 189,
+   "words": 169,
    "sha256": "077c0c75bb9066472501ff02be5d39c767779ac08387d43d3d888bc5ea5b854e",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_init-defaults/"
   },
@@ -10768,7 +10768,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_join-defaults.md",
    "title": "Kubeadm_Config_Print_Join Defaults",
    "content_type": "",
-   "words": 156,
+   "words": 136,
    "sha256": "15a191d9af85b42a83e30829d8033944ebcafdfedfba408ec7375214cb686d3e",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_join-defaults/"
   },
@@ -10776,7 +10776,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_reset-defaults.md",
    "title": "Kubeadm_Config_Print_Reset Defaults",
    "content_type": "",
-   "words": 156,
+   "words": 136,
    "sha256": "1f910ea5eafdebd6c8775067f70cded27441cc336abb91903fdcce50fd19a678",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_reset-defaults/"
   },
@@ -10784,7 +10784,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_upgrade-defaults.md",
    "title": "Kubeadm_Config_Print_Upgrade Defaults",
    "content_type": "",
-   "words": 156,
+   "words": 136,
    "sha256": "7e97f70da2b19c8cabbdd9782201bac4aed17ac85347e74548451cf2939b6181",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_print_upgrade-defaults/"
   },
@@ -10792,7 +10792,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_validate.md",
    "title": "Kubeadm_Config_Validate",
    "content_type": "",
-   "words": 217,
+   "words": 197,
    "sha256": "a0800a9a15c0fd07478241cc643218a97672671a204bffe771454241c28bc923",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_config/kubeadm_config_validate/"
   },
@@ -10800,7 +10800,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/_index.md",
    "title": "Kubeadm_Init",
    "content_type": "",
-   "words": 938,
+   "words": 918,
    "sha256": "193c59f712a90f47fe9bf15a796039965da6e4c9053feabb818ea8450c2fef85",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/"
   },
@@ -10808,7 +10808,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase.md",
    "title": "Kubeadm_Init_Phase",
    "content_type": "",
-   "words": 74,
+   "words": 54,
    "sha256": "2b9452f670bb94f8361a23fdf2e6edfe04b6cdbe4377ad71e98b22d55d2d9dfa",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase/"
   },
@@ -10816,7 +10816,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon.md",
    "title": "Kubeadm_Init_Phase_Addon",
    "content_type": "",
-   "words": 71,
+   "words": 51,
    "sha256": "54ddcaf8bd6e745be25fee9112ede5c9435d868bd9fc3470bb752e320f16f6b2",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon/"
   },
@@ -10824,7 +10824,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_all.md",
    "title": "Kubeadm_Init_Phase_Addon_All",
    "content_type": "",
-   "words": 276,
+   "words": 256,
    "sha256": "71538470d5e7b176da952d0346a211b86d2a7b6342a470b0a1825a531689feb9",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_all/"
   },
@@ -10832,7 +10832,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_coredns.md",
    "title": "Kubeadm_Init_Phase_Addon_Coredns",
    "content_type": "",
-   "words": 243,
+   "words": 223,
    "sha256": "50085dd44aa869efc84d175e36131858e9138c353e1edf57735b80aca09ff5d3",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_coredns/"
   },
@@ -10840,7 +10840,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_kube-proxy.md",
    "title": "Kubeadm_Init_Phase_Addon_Kube Proxy",
    "content_type": "",
-   "words": 254,
+   "words": 234,
    "sha256": "b9a17f60a1d6cc2af26aadb0b8ff5c99d1438e1ba73b0b748cceca826233c642",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_addon_kube-proxy/"
   },
@@ -10848,7 +10848,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_bootstrap-token.md",
    "title": "Kubeadm_Init_Phase_Bootstrap Token",
    "content_type": "",
-   "words": 208,
+   "words": 188,
    "sha256": "627f7255ba3bfd2ccde89643c02e6bfb8763f354f91bae5cfb4f70b41494e6f7",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_bootstrap-token/"
   },
@@ -10856,7 +10856,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs.md",
    "title": "Kubeadm_Init_Phase_Certs",
    "content_type": "",
-   "words": 66,
+   "words": 46,
    "sha256": "d403086ebe0d6378bff77c94d3cd18330e88d1f2a611d5ca8398b444201e0f88",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs/"
   },
@@ -10864,7 +10864,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_all.md",
    "title": "Kubeadm_Init_Phase_Certs_All",
    "content_type": "",
-   "words": 207,
+   "words": 187,
    "sha256": "e60d130a617f0dfd038ecddde4eb20b8428483453ede033822a62b5579da23d2",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_all/"
   },
@@ -10872,7 +10872,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver-etcd-client.md",
    "title": "Kubeadm_Init_Phase_Certs_Apiserver Etcd Client",
    "content_type": "",
-   "words": 147,
+   "words": 127,
    "sha256": "a2da4bc107730cfa02330da23bb0f13255358746c89b860afd2a09d2a6e059d6",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver-etcd-client/"
   },
@@ -10880,7 +10880,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver-kubelet-client.md",
    "title": "Kubeadm_Init_Phase_Certs_Apiserver Kubelet Client",
    "content_type": "",
-   "words": 149,
+   "words": 129,
    "sha256": "474f782a14fac562891e3648df5df6b35465a945b0d9fc7cd0cbf4f33e529d29",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver-kubelet-client/"
   },
@@ -10888,7 +10888,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver.md",
    "title": "Kubeadm_Init_Phase_Certs_Apiserver",
    "content_type": "",
-   "words": 236,
+   "words": 216,
    "sha256": "8a0dee9444facd21509511512059a27298731b13d3d769f851736ed7c31dc260",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_apiserver/"
   },
@@ -10896,7 +10896,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_ca.md",
    "title": "Kubeadm_Init_Phase_Certs_Ca",
    "content_type": "",
-   "words": 150,
+   "words": 130,
    "sha256": "43df3a560133521c57748651594184a1b3806b6820f13c36c357fe3b9be9fa8c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_ca/"
   },
@@ -10904,7 +10904,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-ca.md",
    "title": "Kubeadm_Init_Phase_Certs_Etcd Ca",
    "content_type": "",
-   "words": 147,
+   "words": 127,
    "sha256": "85ffa89bcf48703250577b7ed3312260e145f5856c982683e985f7d520ecb62c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-ca/"
   },
@@ -10912,7 +10912,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-healthcheck-client.md",
    "title": "Kubeadm_Init_Phase_Certs_Etcd Healthcheck Client",
    "content_type": "",
-   "words": 147,
+   "words": 127,
    "sha256": "51d1d6551d5afc9fa8cf248aeddb94d2d1f7dec65616214b0d4e0b2fe03aa5a3",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-healthcheck-client/"
   },
@@ -10920,7 +10920,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-peer.md",
    "title": "Kubeadm_Init_Phase_Certs_Etcd Peer",
    "content_type": "",
-   "words": 156,
+   "words": 136,
    "sha256": "e11abb71fc4b1d4edb029df6c92badfd8587cc7b640dc6c5dcda76d1d178d513",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-peer/"
   },
@@ -10928,7 +10928,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-server.md",
    "title": "Kubeadm_Init_Phase_Certs_Etcd Server",
    "content_type": "",
-   "words": 151,
+   "words": 131,
    "sha256": "cb156a20cd8c3c4160a9f5785213f0b2ce37f2a3a7d4f63ae324989ab6075b04",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-server/"
   },
@@ -10936,7 +10936,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_front-proxy-ca.md",
    "title": "Kubeadm_Init_Phase_Certs_Front Proxy Ca",
    "content_type": "",
-   "words": 148,
+   "words": 128,
    "sha256": "310a076f8a5bdbd7dcfb1739c91ad159b4d64e5408b0f2e2c3686e081fd82e75",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_front-proxy-ca/"
   },
@@ -10944,7 +10944,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_front-proxy-client.md",
    "title": "Kubeadm_Init_Phase_Certs_Front Proxy Client",
    "content_type": "",
-   "words": 146,
+   "words": 126,
    "sha256": "6b5893f398dfd0eee6c3e07114743ff0dd2a2fd86ec83337bde25d2fdb3b6fb8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_front-proxy-client/"
   },
@@ -10952,7 +10952,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_sa.md",
    "title": "Kubeadm_Init_Phase_Certs_Sa",
    "content_type": "",
-   "words": 166,
+   "words": 146,
    "sha256": "be0e382755562ca842b01d8585b5ac66570121bfad97839542d596929fe0765b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_sa/"
   },
@@ -10960,7 +10960,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane.md",
    "title": "Kubeadm_Init_Phase_Control Plane",
    "content_type": "",
-   "words": 76,
+   "words": 56,
    "sha256": "f882232aba0f56f0a5088bd262983171ff3732359c12b58c47592eb4d6537552",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane/"
   },
@@ -10968,7 +10968,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_all.md",
    "title": "Kubeadm_Init_Phase_Control Plane_All",
    "content_type": "",
-   "words": 374,
+   "words": 354,
    "sha256": "9e59313831cadcec3e90322c370c5d7e2ce8d6dc9cdc1bc0e3cd8a7d360652e7",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_all/"
   },
@@ -10976,7 +10976,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_apiserver.md",
    "title": "Kubeadm_Init_Phase_Control Plane_Apiserver",
    "content_type": "",
-   "words": 299,
+   "words": 279,
    "sha256": "10c26abbe224a082c7791b7eee15ae57285c6cf32ba4e1aa7bd574f808e57f15",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_apiserver/"
   },
@@ -10984,7 +10984,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_controller-manager.md",
    "title": "Kubeadm_Init_Phase_Control Plane_Controller Manager",
    "content_type": "",
-   "words": 236,
+   "words": 216,
    "sha256": "f556a61efc61273a1314a443726d39da6d88ee6d68b754e5710f16027f5b33d0",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_controller-manager/"
   },
@@ -10992,7 +10992,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_scheduler.md",
    "title": "Kubeadm_Init_Phase_Control Plane_Scheduler",
    "content_type": "",
-   "words": 212,
+   "words": 192,
    "sha256": "ecf9710e20375c8804d35dd6e12cdf975e54d103fa2906b56619e2a51ff0fce5",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_control-plane_scheduler/"
   },
@@ -11000,7 +11000,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_etcd.md",
    "title": "Kubeadm_Init_Phase_Etcd",
    "content_type": "",
-   "words": 72,
+   "words": 52,
    "sha256": "d834130de8e9cdcbfdc757dfea6bc6b438cde7dffa23e1eb639ab8c2dbf56a9a",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_etcd/"
   },
@@ -11008,7 +11008,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_etcd_local.md",
    "title": "Kubeadm_Init_Phase_Etcd_Local",
    "content_type": "",
-   "words": 257,
+   "words": 237,
    "sha256": "a15a345ad37899aa401519e1ac0a01c47e06f9a20998e07f60bc03d8ea9ee3ee",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_etcd_local/"
   },
@@ -11016,7 +11016,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig",
    "content_type": "",
-   "words": 79,
+   "words": 59,
    "sha256": "8eae4a37d2602f29716da6e5624c7d4950f4b594c5421b4f4b561fa4ae245bd8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig/"
   },
@@ -11024,7 +11024,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_admin.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_Admin",
    "content_type": "",
-   "words": 209,
+   "words": 189,
    "sha256": "fcff36297fe84cc8189cecff590aa78fb1d16f53eeb1efb49047b7408286ba27",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_admin/"
   },
@@ -11032,7 +11032,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_all.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_All",
    "content_type": "",
-   "words": 190,
+   "words": 170,
    "sha256": "d525757b545eec9f57b48ef41180d584faaf51f0ac17ad87aad9867d5e7e0096",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_all/"
   },
@@ -11040,7 +11040,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_controller-manager.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_Controller Manager",
    "content_type": "",
-   "words": 205,
+   "words": 185,
    "sha256": "ef7b6a8a43f7aaf1a977a3e2b7cbc11e9003756c2ad518ea61a1fb3a13eed72f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_controller-manager/"
   },
@@ -11048,7 +11048,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_kubelet.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_Kubelet",
    "content_type": "",
-   "words": 243,
+   "words": 223,
    "sha256": "0fc1e6c706d2c17ced466ce1ae64d4c44867dd80f73a7f7455ff284a009bc351",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_kubelet/"
   },
@@ -11056,7 +11056,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_scheduler.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_Scheduler",
    "content_type": "",
-   "words": 203,
+   "words": 183,
    "sha256": "62396241dee6c0eea64e464da4ea36f4f27417d623008266ed3dcfd41136d177",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_scheduler/"
   },
@@ -11064,7 +11064,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_super-admin.md",
    "title": "Kubeadm_Init_Phase_Kubeconfig_Super Admin",
    "content_type": "",
-   "words": 192,
+   "words": 172,
    "sha256": "f343d805cec561826aca09faa7ba7c083996aa0a39af74a4eb6edd69c73b4d70",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubeconfig_super-admin/"
   },
@@ -11072,7 +11072,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize.md",
    "title": "Kubeadm_Init_Phase_Kubelet Finalize",
    "content_type": "",
-   "words": 93,
+   "words": 73,
    "sha256": "d2dda5278ec7adc87f82330078fa9d84b99a2ade6e7fa723ca91a05dec06e047",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize/"
   },
@@ -11080,7 +11080,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize_all.md",
    "title": "Kubeadm_Init_Phase_Kubelet Finalize_All",
    "content_type": "",
-   "words": 124,
+   "words": 104,
    "sha256": "ac64b9849ff456af67327e1b2b6cba1fe1b05784df4b14d01f8a7dab7ecaae5b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize_all/"
   },
@@ -11088,7 +11088,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize_enable-client-cert-rotation.md",
    "title": "Kubeadm_Init_Phase_Kubelet Finalize_Enable Client Cert Rotation",
    "content_type": "",
-   "words": 105,
+   "words": 85,
    "sha256": "0673f339bef431dde2d48fd6bc0a9686cab547a14f3796d31c5066522e7e513b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-finalize_enable-client-cert-rotation/"
   },
@@ -11096,7 +11096,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-start.md",
    "title": "Kubeadm_Init_Phase_Kubelet Start",
    "content_type": "",
-   "words": 270,
+   "words": 250,
    "sha256": "930a08650afbbfa3970b6460a35879f33cf90d890b460b731b0bec273c9b9ad1",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_kubelet-start/"
   },
@@ -11104,7 +11104,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_mark-control-plane.md",
    "title": "Kubeadm_Init_Phase_Mark Control Plane",
    "content_type": "",
-   "words": 142,
+   "words": 122,
    "sha256": "7ce9a3a727ceeee1dd6813398f9cce03e3d376079cb4f7f83de97b5ae00e3b67",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_mark-control-plane/"
   },
@@ -11112,7 +11112,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_preflight.md",
    "title": "Kubeadm_Init_Phase_Preflight",
    "content_type": "",
-   "words": 188,
+   "words": 168,
    "sha256": "becb3a8a4ed20243b1cf363dd101f8a8a71b8a2a0c1837b03485356924fa708f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_preflight/"
   },
@@ -11120,7 +11120,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_show-join-command.md",
    "title": "Kubeadm_Init_Phase_Show Join Command",
    "content_type": "",
-   "words": 73,
+   "words": 53,
    "sha256": "14b86739e3e0c4ddf89882e10aaa58568990a37d498859287b51225dc350fb48",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_show-join-command/"
   },
@@ -11128,7 +11128,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-certs.md",
    "title": "Kubeadm_Init_Phase_Upload Certs",
    "content_type": "",
-   "words": 183,
+   "words": 163,
    "sha256": "849098405c0ad09587a9544e4d83ca91874d3d8c8ea3291414a5c6ce8be5d8e0",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-certs/"
   },
@@ -11136,7 +11136,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config.md",
    "title": "Kubeadm_Init_Phase_Upload Config",
    "content_type": "",
-   "words": 73,
+   "words": 53,
    "sha256": "78658a47ad7341dc3f459bba0056548a59639d3f9cc0e865a46b755f5d112c56",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config/"
   },
@@ -11144,7 +11144,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_all.md",
    "title": "Kubeadm_Init_Phase_Upload Config_All",
    "content_type": "",
-   "words": 165,
+   "words": 145,
    "sha256": "b252ca37eb565233eeb7bd0251dba80865f9feba4edf2cfe769202a170324120",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_all/"
   },
@@ -11152,7 +11152,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_kubeadm.md",
    "title": "Kubeadm_Init_Phase_Upload Config_Kubeadm",
    "content_type": "",
-   "words": 208,
+   "words": 188,
    "sha256": "72b74103ecae0902dad20ddfcbeba0931f36f8ccb6389c25e271529a1f8776bf",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_kubeadm/"
   },
@@ -11160,7 +11160,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_kubelet.md",
    "title": "Kubeadm_Init_Phase_Upload Config_Kubelet",
    "content_type": "",
-   "words": 210,
+   "words": 190,
    "sha256": "abcc95104e2fdde013c32f78a3fdf677c9153c574965b30990b32341ec9497da",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_upload-config_kubelet/"
   },
@@ -11168,7 +11168,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_wait-control-plane.md",
    "title": "Kubeadm_Init_Phase_Wait Control Plane",
    "content_type": "",
-   "words": 71,
+   "words": 51,
    "sha256": "c8bbcde52f1693d5f7917868c13af8feaed1674dc792b8f1459a7f4811b54d09",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_wait-control-plane/"
   },
@@ -11176,7 +11176,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/_index.md",
    "title": "Kubeadm_Join",
    "content_type": "",
-   "words": 934,
+   "words": 914,
    "sha256": "80b9e0da196fb5d03124c7f9e5fe193ca4927b31d18722c3576c2488b16c6fc8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/"
   },
@@ -11184,7 +11184,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase.md",
    "title": "Kubeadm_Join_Phase",
    "content_type": "",
-   "words": 74,
+   "words": 54,
    "sha256": "89d72277d40f045fc5a7fb65005114ca677be7401ad5bdf259ef85841521ca70",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase/"
   },
@@ -11192,7 +11192,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join.md",
    "title": "Kubeadm_Join_Phase_Control Plane Join",
    "content_type": "",
-   "words": 90,
+   "words": 70,
    "sha256": "49c470b2025d949a0c20b1a2cc14d0fd6f8124668d4a1f7e2e287350694f9346",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join/"
   },
@@ -11200,7 +11200,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join_all.md",
    "title": "Kubeadm_Join_Phase_Control Plane Join_All",
    "content_type": "",
-   "words": 223,
+   "words": 203,
    "sha256": "f51c9b1118381ba59a6e913851484576348ceb413c515f8686402006a6fc7760",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join_all/"
   },
@@ -11208,7 +11208,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join_mark-control-plane.md",
    "title": "Kubeadm_Join_Phase_Control Plane Join_Mark Control Plane",
    "content_type": "",
-   "words": 110,
+   "words": 90,
    "sha256": "e5b1b97261c01c8576c6d89d48620ce8e72b5fa4f2e6f5288e87d6d6da4224c8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-join_mark-control-plane/"
   },
@@ -11216,7 +11216,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare",
    "content_type": "",
-   "words": 90,
+   "words": 70,
    "sha256": "1da672d4469335275981f3aeba427e35bbda3aee30dcdfa41a8482eb405d370b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare/"
   },
@@ -11224,7 +11224,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_all.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare_All",
    "content_type": "",
-   "words": 377,
+   "words": 357,
    "sha256": "7ef0e860390e5e10e735f21623a3063ecd45ea61d3b1d2ee932dc62a0926e5e0",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_all/"
   },
@@ -11232,7 +11232,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_certs.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare_Certs",
    "content_type": "",
-   "words": 246,
+   "words": 226,
    "sha256": "6ce1c67cb7f6d346dd5447deecb08b2b9f5225215f5d32b72f20b3383eb1de39",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_certs/"
   },
@@ -11240,7 +11240,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_control-plane.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare_Control Plane",
    "content_type": "",
-   "words": 241,
+   "words": 221,
    "sha256": "bf984d02348348999cdc8d7df89ea65ea4846ab8e105cd410d34e4b4a16f30eb",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_control-plane/"
   },
@@ -11248,7 +11248,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_download-certs.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare_Download Certs",
    "content_type": "",
-   "words": 237,
+   "words": 217,
    "sha256": "5bc3caae7bc6cd89034be568bb1a15e4b3d9e586a5945b62ab492ed374f4777c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_download-certs/"
   },
@@ -11256,7 +11256,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_kubeconfig.md",
    "title": "Kubeadm_Join_Phase_Control Plane Prepare_Kubeconfig",
    "content_type": "",
-   "words": 236,
+   "words": 216,
    "sha256": "bdab8e856111e74a987bd98b340ed0deac464c59312956797cb2d1397c3568ec",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_control-plane-prepare_kubeconfig/"
   },
@@ -11264,7 +11264,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_etcd-join.md",
    "title": "Kubeadm_Join_Phase_Etcd Join",
    "content_type": "",
-   "words": 237,
+   "words": 217,
    "sha256": "c4d9141875ea485657bfba5cd0bdd3984679701e43f220cce80eb55dab980b6c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_etcd-join/"
   },
@@ -11272,7 +11272,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_kubelet-start.md",
    "title": "Kubeadm_Join_Phase_Kubelet Start",
    "content_type": "",
-   "words": 332,
+   "words": 312,
    "sha256": "c67106d65664641d7878b58595dd5bcc6a8d30b4bb26fab36e3bd69f8131e7a5",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_kubelet-start/"
   },
@@ -11280,7 +11280,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_kubelet-wait-bootstrap.md",
    "title": "Kubeadm_Join_Phase_Kubelet Wait Bootstrap",
    "content_type": "",
-   "words": 130,
+   "words": 110,
    "sha256": "d54af66480e383c60b6e70a0505380c04ad90542375a8f9cc995e6b42d74fb94",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_kubelet-wait-bootstrap/"
   },
@@ -11288,7 +11288,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_preflight.md",
    "title": "Kubeadm_Join_Phase_Preflight",
    "content_type": "",
-   "words": 381,
+   "words": 361,
    "sha256": "e150b9350c3b0b0cd1e258bfc4af39d9c640b1df57b8d89536e0c964ee366f4f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_preflight/"
   },
@@ -11296,7 +11296,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_wait-control-plane.md",
    "title": "Kubeadm_Join_Phase_Wait Control Plane",
    "content_type": "",
-   "words": 71,
+   "words": 51,
    "sha256": "a4db417f353ae6b4565321629cf3a863cfc3b5b29cc27dd70033ee77403301de",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_join/kubeadm_join_phase_wait-control-plane/"
   },
@@ -11304,7 +11304,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_kubeconfig/_index.md",
    "title": "Kubeadm_Kubeconfig",
    "content_type": "",
-   "words": 60,
+   "words": 40,
    "sha256": "5a2ed9a065f20608026d5c4c63f75b7231d0e35f795f42ca35dc27222a5b959c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_kubeconfig/"
   },
@@ -11312,7 +11312,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_kubeconfig/kubeadm_kubeconfig_user.md",
    "title": "Kubeadm_Kubeconfig_User",
    "content_type": "",
-   "words": 201,
+   "words": 181,
    "sha256": "9bd881d5456eb3b126ae75a2c9d8a1396f9ec0ae915359a4be8c298e54f320ea",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_kubeconfig/kubeadm_kubeconfig_user/"
   },
@@ -11320,7 +11320,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_reset/_index.md",
    "title": "Kubeadm_Reset",
    "content_type": "",
-   "words": 264,
+   "words": 244,
    "sha256": "66bc615fa59f6acd5dbc1969a580a2804b41cbc51ed1271723267209004c5325",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_reset/"
   },
@@ -11328,7 +11328,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase.md",
    "title": "Kubeadm_Reset_Phase",
    "content_type": "",
-   "words": 74,
+   "words": 54,
    "sha256": "23b6dad6c1a14150ca6c8c6991d8eedc29dace09234c2a22aee9155e53ad28f1",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase/"
   },
@@ -11336,7 +11336,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_cleanup-node.md",
    "title": "Kubeadm_Reset_Phase_Cleanup Node",
    "content_type": "",
-   "words": 143,
+   "words": 123,
    "sha256": "de20f9b875f75eaa1c0178204915e9b9d68b14151a63cfbd6ce7be86a48f27f5",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_cleanup-node/"
   },
@@ -11344,7 +11344,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_preflight.md",
    "title": "Kubeadm_Reset_Phase_Preflight",
    "content_type": "",
-   "words": 119,
+   "words": 99,
    "sha256": "29c0cc38b13bfa3101f76012c6ba7b8c9083b1b1f6aa39c911fda67faf398367",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_preflight/"
   },
@@ -11352,7 +11352,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_remove-etcd-member.md",
    "title": "Kubeadm_Reset_Phase_Remove Etcd Member",
    "content_type": "",
-   "words": 120,
+   "words": 100,
    "sha256": "8b0ee16a469c971a0cd02c48b24c6f2ec261836ed0463738b6eae19bf6f972ec",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_reset/kubeadm_reset_phase_remove-etcd-member/"
   },
@@ -11360,7 +11360,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_token/_index.md",
    "title": "Kubeadm_Token",
    "content_type": "",
-   "words": 288,
+   "words": 268,
    "sha256": "71399bf94f828e9514391cbce31b3a14f0f36a7c8af487723ceaa5c07cc84fc8",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_token/"
   },
@@ -11368,7 +11368,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_create.md",
    "title": "Kubeadm_Token_Create",
    "content_type": "",
-   "words": 329,
+   "words": 309,
    "sha256": "bba3b30d78d3d2a855b875c81cd242e29e2133d3edec01537bbc21a8aa57d6fe",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_create/"
   },
@@ -11376,7 +11376,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_delete.md",
    "title": "Kubeadm_Token_Delete",
    "content_type": "",
-   "words": 144,
+   "words": 124,
    "sha256": "9a07ef1ecfc0190946494482a0f4b590d62bd7f14e7f72b251a8cb5a6052c717",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_delete/"
   },
@@ -11384,7 +11384,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_generate.md",
    "title": "Kubeadm_Token_Generate",
    "content_type": "",
-   "words": 198,
+   "words": 178,
    "sha256": "d7ca4de248fc54cf48d68d1c0e952b3ed028ef2dfa049829e005831d393e5033",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_generate/"
   },
@@ -11392,7 +11392,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_list.md",
    "title": "Kubeadm_Token_List",
    "content_type": "",
-   "words": 177,
+   "words": 157,
    "sha256": "1b68ff94cf40e5fb3429e459e614d129c31aa1d5d76397367cb270f0f97a6f06",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_list/"
   },
@@ -11400,7 +11400,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/_index.md",
    "title": "Kubeadm_Upgrade",
    "content_type": "",
-   "words": 73,
+   "words": 53,
    "sha256": "91d78142db6e2c521c8e48807f3bc4c1760eb77291ec47824d9e020fb897d72f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/"
   },
@@ -11408,7 +11408,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply.md",
    "title": "Kubeadm_Upgrade_Apply",
    "content_type": "",
-   "words": 437,
+   "words": 417,
    "sha256": "a4a5da7dea8e5d8b00580f253add9090409cf8cfb88ba0b92ea99cfee473802c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply/"
   },
@@ -11416,7 +11416,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase.md",
    "title": "Kubeadm_Upgrade_Apply_Phase",
    "content_type": "",
-   "words": 75,
+   "words": 55,
    "sha256": "acf281c52e193dd5ecb39cb04c54be07515df07f8a2a8069e5583608e17735df",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase/"
   },
@@ -11424,7 +11424,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Addon",
    "content_type": "",
-   "words": 70,
+   "words": 50,
    "sha256": "2ebecb5ffde408b5f9288f7814fc40c80998cc632be01e395ab00752375069b3",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon/"
   },
@@ -11432,7 +11432,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_all.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Addon_All",
    "content_type": "",
-   "words": 204,
+   "words": 184,
    "sha256": "9b06c5267b91c3e0249f2a49965c1d9d0698de96f8c209cbafa9719284115632",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_all/"
   },
@@ -11440,7 +11440,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_coredns.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Addon_Coredns",
    "content_type": "",
-   "words": 204,
+   "words": 184,
    "sha256": "24da2d2419c10b25aca66172ff0573f922cb5d0c7007960ddd686f6bd082e1d9",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_coredns/"
   },
@@ -11448,7 +11448,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_kube-proxy.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Addon_Kube Proxy",
    "content_type": "",
-   "words": 204,
+   "words": 184,
    "sha256": "6f46d628bdb8cc14e899eb2bc728a9adf3b5af181976ccc1d83b4c3a7ae8f1d2",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_addon_kube-proxy/"
   },
@@ -11456,7 +11456,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_bootstrap-token.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Bootstrap Token",
    "content_type": "",
-   "words": 129,
+   "words": 109,
    "sha256": "84dae71698efaf8b3a0fa9656e8339a7f6c5df9112b7beb0b0e1d73c2121e40b",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_bootstrap-token/"
   },
@@ -11464,7 +11464,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_control-plane.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Control Plane",
    "content_type": "",
-   "words": 227,
+   "words": 207,
    "sha256": "18f203593ddcd8d9051f081a4b6f3273af3b16c448acaeb8491ae8d55022a92f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_control-plane/"
   },
@@ -11472,7 +11472,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_kubelet-config.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Kubelet Config",
    "content_type": "",
-   "words": 217,
+   "words": 197,
    "sha256": "40881829941864758ac9d3b1f515fa1400b0da4a8af69ffea2825a1ce4d0555d",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_kubelet-config/"
   },
@@ -11480,7 +11480,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_post-upgrade.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Post Upgrade",
    "content_type": "",
-   "words": 126,
+   "words": 106,
    "sha256": "ab66a64d83fcc48501f1df32f3a46814bb2d1f0263d3fc274a4eb100a22d9db4",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_post-upgrade/"
   },
@@ -11488,7 +11488,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_preflight.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Preflight",
    "content_type": "",
-   "words": 224,
+   "words": 204,
    "sha256": "f893d11e00334ec5d820cb2996dccf52ba2e13c8f4601149abaa2dd302a433f1",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_preflight/"
   },
@@ -11496,7 +11496,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Upload Config",
    "content_type": "",
-   "words": 73,
+   "words": 53,
    "sha256": "71f283a162ef008fcaff0dfc125cc93ac646d33b21d964c0d70b056b13437434",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config/"
   },
@@ -11504,7 +11504,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_all.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Upload Config_All",
    "content_type": "",
-   "words": 129,
+   "words": 109,
    "sha256": "34a9da12bf4304c958a39e46c0ea1cca15d702625a17399ea26956a1e7b7a516",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_all/"
   },
@@ -11512,7 +11512,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_kubeadm.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Upload Config_Kubeadm",
    "content_type": "",
-   "words": 130,
+   "words": 110,
    "sha256": "d517ce1e14ef32164d9adc2145548570afe81ca1a60a39eb496b2e5e7f862592",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_kubeadm/"
   },
@@ -11520,7 +11520,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_kubelet.md",
    "title": "Kubeadm_Upgrade_Apply_Phase_Upload Config_Kubelet",
    "content_type": "",
-   "words": 130,
+   "words": 110,
    "sha256": "bbf3257e9c3f2ecaaf7bb108a67f254ae75eff47bb06daabf11d0720ace15c9f",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_apply_phase_upload-config_kubelet/"
   },
@@ -11528,7 +11528,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_diff.md",
    "title": "Kubeadm_Upgrade_Diff",
    "content_type": "",
-   "words": 138,
+   "words": 118,
    "sha256": "e64f7b7004320fbc0bd39bdee49aae4da05598dc2102740e2844b375413d4e89",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_diff/"
   },
@@ -11536,7 +11536,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node.md",
    "title": "Kubeadm_Upgrade_Node",
    "content_type": "",
-   "words": 318,
+   "words": 298,
    "sha256": "c21b3740652bd0f0b4c4871541f6f0b44d29c091a528df76eb1d9c875f2c92ac",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node/"
   },
@@ -11544,7 +11544,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase.md",
    "title": "Kubeadm_Upgrade_Node_Phase",
    "content_type": "",
-   "words": 75,
+   "words": 55,
    "sha256": "3cb0c01ba43218e5c3b2bf66d58f3483718c74d0a27aa4fdbf7abb5f9337a348",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase/"
   },
@@ -11552,7 +11552,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Addon",
    "content_type": "",
-   "words": 70,
+   "words": 50,
    "sha256": "734d0815bce59606b7300491bfb43eed1e261c288a1fba0f2ef715eaa650106c",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon/"
   },
@@ -11560,7 +11560,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_all.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Addon_All",
    "content_type": "",
-   "words": 205,
+   "words": 185,
    "sha256": "2f73e29f239d75ca06a1ad75f8bd7b20d2b659223b347a493b1d6e677feb42f1",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_all/"
   },
@@ -11568,7 +11568,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_coredns.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Addon_Coredns",
    "content_type": "",
-   "words": 205,
+   "words": 185,
    "sha256": "73a0865b5ac53f39a84121cb9a5a06d2c2f9bb22ce3bcbc94d037a3139b594fd",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_coredns/"
   },
@@ -11576,7 +11576,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_kube-proxy.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Addon_Kube Proxy",
    "content_type": "",
-   "words": 205,
+   "words": 185,
    "sha256": "e996e45503f7532f1a2a5ee62ca029ed1ce66fdc9ecf2ee6639a8c8782db3f70",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_addon_kube-proxy/"
   },
@@ -11584,7 +11584,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_control-plane.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Control Plane",
    "content_type": "",
-   "words": 235,
+   "words": 215,
    "sha256": "2f3b06087994c76071c9a0bcf7200f80b18758429cb8c1d987202711e3021b6a",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_control-plane/"
   },
@@ -11592,7 +11592,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_kubelet-config.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Kubelet Config",
    "content_type": "",
-   "words": 218,
+   "words": 198,
    "sha256": "b170adf5032179ee36fe59b34b8d650a402b04082eea3206305b63dab8bbadce",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_kubelet-config/"
   },
@@ -11600,7 +11600,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_post-upgrade.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Post Upgrade",
    "content_type": "",
-   "words": 127,
+   "words": 107,
    "sha256": "86d8896f6543197f85f51a2443879ccdc615ea0a89f9b8f6764839cd994acf78",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_post-upgrade/"
   },
@@ -11608,7 +11608,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_preflight.md",
    "title": "Kubeadm_Upgrade_Node_Phase_Preflight",
    "content_type": "",
-   "words": 109,
+   "words": 89,
    "sha256": "715e82b19d0cde7e1a48132623b39a21868d7dfc86118d74a5ba4ef2046f6ebc",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_node_phase_preflight/"
   },
@@ -11616,7 +11616,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_plan.md",
    "title": "Kubeadm_Upgrade_Plan",
    "content_type": "",
-   "words": 300,
+   "words": 280,
    "sha256": "d73acba46cf6cb8893cf7c5549ad01b5c43a33230241876692808a7ad34e26b0",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_upgrade/kubeadm_upgrade_plan/"
   },
@@ -11624,7 +11624,7 @@
    "path": "reference/setup-tools/kubeadm/generated/kubeadm_version/_index.md",
    "title": "Kubeadm_Version",
    "content_type": "",
-   "words": 80,
+   "words": 60,
    "sha256": "273093593559d8809863e6cc1ec54994bc1537409d1f539953815fe17373cc29",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/generated/kubeadm_version/"
   },
@@ -11656,7 +11656,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-config.md",
    "title": "kubeadm config",
    "content_type": "concept",
-   "words": 1647,
+   "words": 1507,
    "sha256": "77df794d0e471491c840c41054e6e68ba9d0c454224a9dc08d57066efd675285",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-config/"
   },
@@ -11672,7 +11672,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-init.md",
    "title": "kubeadm init",
    "content_type": "concept",
-   "words": 3581,
+   "words": 3561,
    "sha256": "b6d3c559a658f27a89091a74d32416b566c079e05e1fb413e875bfe94623db91",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/"
   },
@@ -11688,7 +11688,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-join.md",
    "title": "kubeadm join",
    "content_type": "concept",
-   "words": 2646,
+   "words": 2626,
    "sha256": "8054f526b7b09517c03b464a27db447ff4b2f84ea4c375e109e366246ccad435",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-join/"
   },
@@ -11712,7 +11712,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-reset.md",
    "title": "kubeadm reset",
    "content_type": "concept",
-   "words": 935,
+   "words": 915,
    "sha256": "3a6f64e005499103424bd9cc93d777589d537c6e075d1a1ef37f7db64bff42a0",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-reset/"
   },
@@ -11720,7 +11720,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-token.md",
    "title": "kubeadm token",
    "content_type": "concept",
-   "words": 939,
+   "words": 859,
    "sha256": "218c9b643c1ad88bf8dadefa8d8cf77668099ea142ae4e09960bd608e3a927a6",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-token/"
   },
@@ -11736,7 +11736,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-upgrade.md",
    "title": "kubeadm upgrade",
    "content_type": "concept",
-   "words": 1413,
+   "words": 1333,
    "sha256": "75281252c190c7d9f022c5d4d949010b586689e20435c308f7199f64452a86d3",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-upgrade/"
   },
@@ -11744,7 +11744,7 @@
    "path": "reference/setup-tools/kubeadm/kubeadm-version.md",
    "title": "kubeadm version",
    "content_type": "concept",
-   "words": 87,
+   "words": 67,
    "sha256": "0b06de41341f0997e8968844a8dee38530b12a7fbedcf05722ca55bc69918d00",
    "url": "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-version/"
   },
@@ -11800,7 +11800,7 @@
    "path": "reference/using-api/cel.md",
    "title": "Common Expression Language in Kubernetes",
    "content_type": "concept",
-   "words": 4684,
+   "words": 4696,
    "sha256": "095b936bc071ec1cb7981132cddf80e0e2956aecdeae00aff016b6c3044a4be9",
    "url": "https://kubernetes.io/docs/reference/using-api/cel/"
   },
@@ -12304,7 +12304,7 @@
    "path": "tasks/administer-cluster/encrypt-data.md",
    "title": "Encrypting Confidential Data at Rest",
    "content_type": "task",
-   "words": 4086,
+   "words": 4084,
    "sha256": "d9f00c058ca3e7cb93f01fffed7341f7116d7df9a5e3d177ed0784c1ca422809",
    "url": "https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/"
   },
@@ -12936,7 +12936,7 @@
    "path": "tasks/configure-pod-container/create-hostprocess-pod.md",
    "title": "Create a Windows HostProcess Pod",
    "content_type": "task",
-   "words": 1436,
+   "words": 1434,
    "sha256": "a90f6085f2b9d8de3b55c59909dce4a939abf62aac4851e1c78220c1c566afaa",
    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/create-hostprocess-pod/"
   },
@@ -13024,7 +13024,7 @@
    "path": "tasks/configure-pod-container/security-context.md",
    "title": "Configure a Security Context for a Pod or Container",
    "content_type": "task",
-   "words": 4769,
+   "words": 4757,
    "sha256": "ba02b9f36e5005d435e82c93903d933b4d057ebc613937399452137fa120ae0e",
    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/"
   },
@@ -13856,7 +13856,7 @@
    "path": "test.md",
    "title": "Docs smoke test page",
    "content_type": "",
-   "words": 1856,
+   "words": 1862,
    "sha256": "074293c00daee89d8487b3fb24795c72133c55e1730b6d55e125821f03ca349b",
    "url": "https://kubernetes.io/docs/test/"
   },

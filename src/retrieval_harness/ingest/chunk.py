@@ -24,13 +24,12 @@ from pathlib import Path
 
 import yaml
 
+from ..paths import CHUNKS_PATH, MANIFEST_DIR, PROCESSED_DIR
 from . import (
     DOCS_BASE_URL,
     DOCS_SUBDIR,
     EXAMPLES_SUBDIR,
     INCLUDES_SUBDIR,
-    MANIFEST_DIR,
-    PROCESSED_DIR,
     SNAPSHOT_COMMIT,
     SNAPSHOT_CONTENT_HASH,
     SNAPSHOT_DIR,
@@ -42,7 +41,6 @@ from . import (
 MAX_WORDS = 600  # ~800 tokens at ~1.3 tokens/word
 OVERLAP = 0.15
 
-CHUNKS_PATH = PROCESSED_DIR / "chunks.jsonl"
 MANIFEST_PATH = MANIFEST_DIR / f"k8s-docs-{SNAPSHOT_VERSION}.json"
 
 # {{% heading "whatsnext" %}} -> the English string Hugo renders (i18n/en/en.toml)
@@ -69,8 +67,8 @@ _COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
 _IMG_RE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
 _LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]*\)")
 _HTML_TAG_RE = re.compile(
-    r"</?(?:a|b|br|code|details|div|em|figcaption|figure|hr|i|img|kbd|li|ol|p|pre|"
-    r"span|strong|sub|summary|sup|table|tbody|td|th|thead|tr|ul)\b[^>]*>",
+    r"</?(?:a|b|br|caption|code|col|colgroup|details|div|em|figcaption|figure|h[1-6]|hr|i|img|"
+    r"kbd|label|li|ol|p|pre|span|strong|sub|summary|sup|table|tbody|td|th|thead|tr|tt|u|ul)\b[^>]*>",
     re.I,
 )
 _TAG_RE = re.compile(r"\{\{[<%].*?[>%]\}\}", re.S)
