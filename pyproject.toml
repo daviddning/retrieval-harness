@@ -1,0 +1,6 @@
+[project]
+name = "retrieval-harness"
+version = "0.1.0"
+description = "Retrieval + grounding evaluation harness with a CI quality gate."
+requires-python = ">=3.12"
+dependencies = []

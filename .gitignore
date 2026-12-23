@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# secrets
+.env
+
+# corpus + generated artifacts (regenerable from manifests)
+data/raw/
+data/processed/
+indexes/
+runs/
