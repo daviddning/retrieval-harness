@@ -65,6 +65,7 @@ def parse_verdict(text: str) -> dict:
 def summarize_rows(rows: list[dict]) -> dict:
     ans = [r for r in rows if r["slice"] != "trap"]
     traps = [r for r in rows if r["slice"] == "trap"]
+    answered = [r for r in ans if not r["verdict"].get("refused")]
 
     def rate(rs: list[dict], key: str) -> float:
         vals = [bool(r["verdict"].get(key)) for r in rs if key in r["verdict"]]
@@ -73,8 +74,8 @@ def summarize_rows(rows: list[dict]) -> dict:
     return {
         "n_answerable": len(ans),
         "correct_rate": rate(ans, "correct"),
-        "faithful_rate": rate(ans, "faithful"),
-        "citation_ok_rate": rate(ans, "citation_ok"),
+        "faithful_rate": rate(answered, "faithful"),
+        "citation_ok_rate": rate(answered, "citation_ok"),
         "refused_rate": rate(ans, "refused"),
         "n_traps": len(traps),
         "false_confidence_rate": (
