@@ -68,3 +68,9 @@ Built from doc-to-doc links / shared entities; same writing rules apply.
 5. Duplicate check: no near-duplicate questions (token Jaccard below threshold).
 6. Freeze: sha256 of the file recorded; no edits after the first tuning run.
    Changes are a new version (questions_v2.jsonl), never a silent edit.
+
+
+## Frozen v1
+
+- `eval/questions.jsonl` - 150 items: answerable 90, trap 30, multi-hop 30
+- sha256: `34f18e37f462a8115c24c8dcbafd4503c62efdffab8623f232fd6e7dd50da09f`
