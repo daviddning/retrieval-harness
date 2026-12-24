@@ -7,14 +7,11 @@ together if the chunker changes.
 
 from __future__ import annotations
 
-import json
-
 from ..paths import INDEX_DIR
 from . import Hit
 
 MODEL_NAME = "BAAI/bge-small-en-v1.5"
 INDEX_PATH = INDEX_DIR / "dense-bge-small-en-v1.5.faiss"
-META_PATH = INDEX_DIR / "dense-bge-small-en-v1.5.json"
 
 
 def _model():
@@ -39,13 +36,6 @@ def build_dense_index(chunks: list[dict], batch_size: int = 32):
     index.add(emb)
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
     faiss.write_index(index, str(INDEX_PATH))
-    META_PATH.write_text(
-        json.dumps(
-            {"model": MODEL_NAME, "dim": int(emb.shape[1]), "vectors": len(chunks)}, indent=1
-        )
-        + "\n",
-        encoding="utf-8",
-    )
     return INDEX_PATH
 
 
