@@ -1,4 +1,4 @@
-"""Eyeball CLI for the two baselines.
+"""Eyeball CLI for the retrieval systems (bm25 and dense).
 
 python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run" -k 5
 python -m retrieval_harness.retrieval dense "which flag makes kubectl apply do a dry run" -k 5
@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 
 from ..corpus import load_chunks
+from ..systems import build_retriever
 
 
 def _print_hits(system: str, query: str, hits, by_id: dict, k: int) -> None:
@@ -40,22 +41,16 @@ def main(argv: list[str] | None = None) -> int:
     chunks = load_chunks()
     by_id = {c["id"]: c for c in chunks}
 
-    if args.system == "bm25":
-        from .bm25 import BM25Index
+    if args.system == "dense" and args.build:
+        from .dense import build_dense_index
 
-        hits = BM25Index(chunks).search(args.query, args.k)
-        _print_hits("bm25", args.query, hits, by_id, args.k)
-        return 0
-
-    from . import dense
-
-    if args.build:
-        path = dense.build_dense_index(chunks)
+        path = build_dense_index(chunks)
         print(f"wrote {path}")
         if not args.query:
             return 0
-    hits = dense.DenseIndex(chunks).search(args.query, args.k)
-    _print_hits("dense", args.query, hits, by_id, args.k)
+
+    hits = build_retriever(args.system, chunks).search(args.query, args.k)
+    _print_hits(args.system, args.query, hits, by_id, args.k)
     return 0
 
 
