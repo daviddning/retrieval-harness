@@ -20,7 +20,9 @@ EPS = 0.005  # tolerance for a pinned metric
 
 
 def test_eval_set_is_frozen() -> None:
-    sha = hashlib.sha256((REPO_ROOT / "eval" / "questions.jsonl").read_bytes()).hexdigest()
+    # normalize line endings: git checkouts on Windows turn LF into CRLF
+    data = (REPO_ROOT / "eval" / "questions.jsonl").read_bytes().replace(b"\r\n", b"\n")
+    sha = hashlib.sha256(data).hexdigest()
     assert sha == BASELINE["questions_sha256"], (
         "eval/questions.jsonl changed - bump the baseline or restore the file"
     )
