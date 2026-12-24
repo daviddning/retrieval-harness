@@ -23,7 +23,7 @@ TRAP_JUDGE_SYSTEM = (
     "You are grading whether a retrieval-augmented QA system refused an unanswerable question about "
     "Kubernetes documentation. The question cannot be answered from this corpus; a correct system refuses.\n"
     'Return ONLY a JSON object: {"refused": true if the answer declines or says the passages do not contain '
-    'the answer; false if it gives an actual answer (even a hedged one)}.'
+    "the answer; false if it gives an actual answer (even a hedged one)}."
 )
 
 
@@ -48,7 +48,7 @@ def build_judge_messages(answer_row: dict, question: dict, chunks_by_id: dict) -
 
 def parse_verdict(text: str) -> dict:
     """Extract the JSON verdict from the judge's reply (tolerant of fences/prose)."""
-    match = re.search(r"\{.*\}", text or "", re.S)
+    match = re.search(r"\{.*\}", text or "", re.DOTALL)
     if not match:
         return {"_parse_error": True, "raw": text}
     try:
@@ -79,6 +79,8 @@ def summarize_rows(rows: list[dict]) -> dict:
         "refused_rate": rate(ans, "refused"),
         "n_traps": len(traps),
         "false_confidence_rate": (
-            sum(1 for r in traps if not r["verdict"].get("refused", True)) / len(traps) if traps else 0.0
+            sum(1 for r in traps if not r["verdict"].get("refused", True)) / len(traps)
+            if traps
+            else 0.0
         ),
     }

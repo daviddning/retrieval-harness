@@ -1,8 +1,8 @@
 """Generation evaluation CLI: answer -> judge -> report.
 
-    python -m retrieval_harness.generation answer --system hybrid
-    python -m retrieval_harness.generation judge --system hybrid
-    python -m retrieval_harness.generation report
+python -m retrieval_harness.generation answer --system hybrid
+python -m retrieval_harness.generation judge --system hybrid
+python -m retrieval_harness.generation report
 """
 
 from __future__ import annotations
@@ -16,7 +16,8 @@ from ..evaluation.runner import load_questions
 from ..llm import chat
 from ..paths import RUNS_DIR
 from ..systems import SYSTEM_NAMES, build_retriever
-from . import answerer, judge as judge_mod
+from . import answerer
+from . import judge as judge_mod
 
 
 def answers_path(system: str):
@@ -35,7 +36,9 @@ def cmd_answer(args: argparse.Namespace) -> int:
         questions = questions[: args.limit]
 
     retriever = build_retriever(args.system, chunks)
-    prepared = [(q, [h.chunk_id for h in retriever.search(q["question"], args.k)]) for q in questions]
+    prepared = [
+        (q, [h.chunk_id for h in retriever.search(q["question"], args.k)]) for q in questions
+    ]
     print(f"retrieved top-{args.k} for {len(prepared)} questions ({args.system})")
 
     def work(pair):
@@ -43,8 +46,11 @@ def cmd_answer(args: argparse.Namespace) -> int:
         texts = [by_id[i] for i in ids if i in by_id]
         res = answerer.answer_question(q["question"], texts)
         return {
-            "id": q["id"], "system": args.system, "slice": q["slice"],
-            "retrieved_ids": ids, **res,
+            "id": q["id"],
+            "system": args.system,
+            "slice": q["slice"],
+            "retrieved_ids": ids,
+            **res,
         }
 
     rows = []
@@ -99,7 +105,9 @@ def cmd_judge(args: argparse.Namespace) -> int:
 
 
 def cmd_report(args: argparse.Namespace) -> int:
-    print(f"{'system':8s} {'n':>4s} {'correct':>8s} {'faithful':>9s} {'citation':>9s} {'refused':>8s} {'traps':>5s} {'false_conf':>10s}")
+    print(
+        f"{'system':8s} {'n':>4s} {'correct':>8s} {'faithful':>9s} {'citation':>9s} {'refused':>8s} {'traps':>5s} {'false_conf':>10s}"
+    )
     for system in SYSTEM_NAMES:
         path = judged_path(system)
         if not path.exists():

@@ -40,7 +40,10 @@ def build_dense_index(chunks: list[dict], batch_size: int = 32):
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
     faiss.write_index(index, str(INDEX_PATH))
     META_PATH.write_text(
-        json.dumps({"model": MODEL_NAME, "dim": int(emb.shape[1]), "vectors": len(chunks)}, indent=1) + "\n",
+        json.dumps(
+            {"model": MODEL_NAME, "dim": int(emb.shape[1]), "vectors": len(chunks)}, indent=1
+        )
+        + "\n",
         encoding="utf-8",
     )
     return INDEX_PATH
@@ -62,12 +65,8 @@ class DenseIndex:
             )
 
     def search(self, query: str, k: int = 5) -> list[Hit]:
-        q = self.model.encode(
-            [query], normalize_embeddings=True, convert_to_numpy=True
-        ).astype("float32")
+        q = self.model.encode([query], normalize_embeddings=True, convert_to_numpy=True).astype(
+            "float32"
+        )
         scores, ids = self.index.search(q, k)
-        return [
-            Hit(self.chunk_ids[int(i)], float(s))
-            for s, i in zip(scores[0], ids[0])
-            if i >= 0
-        ]
+        return [Hit(self.chunk_ids[int(i)], float(s)) for s, i in zip(scores[0], ids[0]) if i >= 0]

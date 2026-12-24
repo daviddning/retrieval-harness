@@ -42,12 +42,24 @@ def main() -> int:
     SNAPSHOT_DIR.parent.mkdir(parents=True, exist_ok=True)
     print(f"cloning {SOURCE_REPO} @ {SNAPSHOT_TAG} ...")
     _git(
-        "clone", "--depth", "1", "--branch", SNAPSHOT_TAG, "--filter=blob:none", "--sparse",
-        SOURCE_REPO, str(SNAPSHOT_DIR),
+        "clone",
+        "--depth",
+        "1",
+        "--branch",
+        SNAPSHOT_TAG,
+        "--filter=blob:none",
+        "--sparse",
+        SOURCE_REPO,
+        str(SNAPSHOT_DIR),
     )
     _git(
-        "-C", str(SNAPSHOT_DIR), "sparse-checkout", "set",
-        DOCS_SUBDIR, INCLUDES_SUBDIR, EXAMPLES_SUBDIR,
+        "-C",
+        str(SNAPSHOT_DIR),
+        "sparse-checkout",
+        "set",
+        DOCS_SUBDIR,
+        INCLUDES_SUBDIR,
+        EXAMPLES_SUBDIR,
     )
 
     head = _git("-C", str(SNAPSHOT_DIR), "rev-parse", "HEAD")

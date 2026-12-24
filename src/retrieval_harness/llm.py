@@ -72,7 +72,13 @@ def chat(
         except urllib.error.HTTPError as exc:
             body = exc.read().decode("utf-8", "replace")[:300]
             last_err = RuntimeError(f"HTTP {exc.code}: {body}")
-        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, KeyError, IndexError) as exc:
+        except (
+            urllib.error.URLError,
+            TimeoutError,
+            json.JSONDecodeError,
+            KeyError,
+            IndexError,
+        ) as exc:
             last_err = exc
         time.sleep(2 * (attempt + 1))
     raise RuntimeError(f"chat failed after {attempts} attempts: {last_err}")

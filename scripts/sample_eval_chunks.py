@@ -57,7 +57,9 @@ def main() -> None:
     # reserves: independent RNG per stratum so skips never disturb the main draw
     for stratum, n_res in RESERVE.items():
         rest = sorted(set(pools[stratum]) - set(out["sample"][stratum]))
-        out["reserve"][stratum] = sorted(random.Random(f"{SEED}:reserve:{stratum}").sample(rest, n_res))
+        out["reserve"][stratum] = sorted(
+            random.Random(f"{SEED}:reserve:{stratum}").sample(rest, n_res)
+        )
         print(f"{stratum:10s} reserve {n_res}")
 
     SAMPLE_PATH.parent.mkdir(parents=True, exist_ok=True)

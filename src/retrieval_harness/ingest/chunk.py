@@ -61,17 +61,17 @@ HEADING_TEXTS = {
 # markdown / shortcode cleaning
 # ---------------------------------------------------------------------------
 
-_FM_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
-_FENCE_RE = re.compile(r"^```[^\n]*\n.*?^```\s*$", re.M | re.S)
-_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+_FM_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.DOTALL)
+_FENCE_RE = re.compile(r"^```[^\n]*\n.*?^```\s*$", re.MULTILINE | re.DOTALL)
+_COMMENT_RE = re.compile(r"<!--.*?-->", re.DOTALL)
 _IMG_RE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
 _LINK_RE = re.compile(r"\[([^\]]+)\]\([^)]*\)")
 _HTML_TAG_RE = re.compile(
     r"</?(?:a|b|br|caption|code|col|colgroup|details|div|em|figcaption|figure|h[1-6]|hr|i|img|"
     r"kbd|label|li|ol|p|pre|span|strong|sub|summary|sup|table|tbody|td|th|thead|tr|tt|u|ul)\b[^>]*>",
-    re.I,
+    re.IGNORECASE,
 )
-_TAG_RE = re.compile(r"\{\{[<%].*?[>%]\}\}", re.S)
+_TAG_RE = re.compile(r"\{\{[<%].*?[>%]\}\}", re.DOTALL)
 
 
 def _block_re(tag: str) -> str:
@@ -94,21 +94,21 @@ def _minor_version(delta: int) -> str:
 def _expand_shortcodes(text: str, page_path: Path, depth: int = 0) -> str:
     """Replace Hugo shortcodes with the plain text they would render to."""
     # shortcode blocks whose content is not prose
-    text = re.sub(_block_re("comment"), "", text, flags=re.S)
-    text = re.sub(_block_re("mermaid"), "", text, flags=re.S)
+    text = re.sub(_block_re("comment"), "", text, flags=re.DOTALL)
+    text = re.sub(_block_re("mermaid"), "", text, flags=re.DOTALL)
 
     # glossary_tooltip -> its visible text; glossary_definition -> the term
     text = re.sub(
         r"\{\{[<%]\s*glossary_tooltip\b(.*?)[>%]\}\}",
         lambda m: _attr(m.group(1), "text") or _attr(m.group(1), "term_id").replace("-", " "),
         text,
-        flags=re.S,
+        flags=re.DOTALL,
     )
     text = re.sub(
         r"\{\{[<%]\s*glossary_definition\b(.*?)[>%]\}\}",
         lambda m: _attr(m.group(1), "term_id").replace("-", " "),
         text,
-        flags=re.S,
+        flags=re.DOTALL,
     )
 
     # feature-state -> "FEATURE STATE: Kubernetes v1.25 [stable]"
@@ -119,12 +119,14 @@ def _expand_shortcodes(text: str, page_path: Path, depth: int = 0) -> str:
             return f"FEATURE STATE: Kubernetes {ver} [{state}]"
         return ""
 
-    text = re.sub(r"\{\{[<%]\s*feature-state\b(.*?)[>%]\}\}", _feature_state, text, flags=re.S)
+    text = re.sub(r"\{\{[<%]\s*feature-state\b(.*?)[>%]\}\}", _feature_state, text, flags=re.DOTALL)
 
     # {{% heading "whatsnext" %}} -> "What's next"
     text = re.sub(
         r'\{\{[<%]\s*heading\s+"([^"]+)"\s*[>%]\}\}',
-        lambda m: HEADING_TEXTS.get(m.group(1).strip().lower(), m.group(1).replace("-", " ").title()),
+        lambda m: HEADING_TEXTS.get(
+            m.group(1).strip().lower(), m.group(1).replace("-", " ").title()
+        ),
         text,
     )
 
@@ -153,7 +155,7 @@ def _expand_shortcodes(text: str, page_path: Path, depth: int = 0) -> str:
         r"\{\{[<%]\s*figure\b(.*?)[>%]\}\}",
         lambda m: _attr(m.group(1), "caption") or _attr(m.group(1), "alt"),
         text,
-        flags=re.S,
+        flags=re.DOTALL,
     )
 
     # code_sample -> the sample file as a fenced code block
@@ -168,10 +170,11 @@ def _expand_shortcodes(text: str, page_path: Path, depth: int = 0) -> str:
         body = p.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n").rstrip()
         return f"```{lang}\n{body}\n```"
 
-    text = re.sub(r"\{\{[<%]\s*code_sample\b(.*?)[>%]\}\}", _code_sample, text, flags=re.S)
+    text = re.sub(r"\{\{[<%]\s*code_sample\b(.*?)[>%]\}\}", _code_sample, text, flags=re.DOTALL)
 
     # include -> inline the included markdown (one level of recursion is enough)
     if depth < 2:
+
         def _include(m: re.Match) -> str:
             name = m.group(1).strip()
             for cand in (
@@ -208,7 +211,7 @@ def clean_prose(text: str) -> str:
     text = _LINK_RE.sub(r"\1", text)
     text = _HTML_TAG_RE.sub(" ", text)
     text = html.unescape(text).replace("\xa0", " ")
-    text = re.sub(r"[ \t]+$", "", text, flags=re.M)
+    text = re.sub(r"[ \t]+$", "", text, flags=re.MULTILINE)
     text = re.sub(r"\n{3,}", "\n\n", text)
     text = re.sub(r"\x00CODE(\d+)\x00", lambda m: blocks[int(m.group(1))], text)
     return text.strip()
@@ -222,7 +225,7 @@ def split_frontmatter(text: str) -> tuple[dict, str]:
         meta = yaml.safe_load(m.group(1))
     except yaml.YAMLError:
         meta = {}
-    return (meta if isinstance(meta, dict) else {}), text[m.end():]
+    return (meta if isinstance(meta, dict) else {}), text[m.end() :]
 
 
 # ---------------------------------------------------------------------------
@@ -295,7 +298,7 @@ def window_text(text: str, max_words: int = MAX_WORDS, overlap: float = OVERLAP)
             step = max(1, int(max_words * (1 - overlap)))
             i = 0
             while i < len(words):
-                windows.append(" ".join(words[i:i + max_words]))
+                windows.append(" ".join(words[i : i + max_words]))
                 if i + max_words >= len(words):
                     break
                 i += step
@@ -337,8 +340,10 @@ def process_doc(path: Path, docs_root: Path) -> tuple[list[Chunk], dict]:
 
     title = str(meta.get("title") or "").strip()
     if not title:
-        m = re.search(r"^#\s+(.+)$", body, flags=re.M)
-        title = m.group(1).strip() if m else (doc_id.split("/")[-1].replace("-", " ").title() or "docs")
+        m = re.search(r"^#\s+(.+)$", body, flags=re.MULTILINE)
+        title = (
+            m.group(1).strip() if m else (doc_id.split("/")[-1].replace("-", " ").title() or "docs")
+        )
 
     chunks: list[Chunk] = []
     cur_blocks: list[tuple[str, str]] = []  # (heading, rendered section block)
@@ -424,7 +429,10 @@ def main() -> int:
 
     digest = content_hash.hexdigest()
     if digest != SNAPSHOT_CONTENT_HASH:
-        print(f"ERROR: content hash mismatch\n  got      {digest}\n  expected {SNAPSHOT_CONTENT_HASH}", file=sys.stderr)
+        print(
+            f"ERROR: content hash mismatch\n  got      {digest}\n  expected {SNAPSHOT_CONTENT_HASH}",
+            file=sys.stderr,
+        )
         return 1
 
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
@@ -453,7 +461,9 @@ def main() -> int:
     n = len(words)
     print(f"docs: {len(docs_meta)}   chunks: {n}")
     if n:
-        print(f"chunk words: min={words[0]} p50={words[n // 2]} p90={words[int(n * 0.9)]} max={words[-1]}")
+        print(
+            f"chunk words: min={words[0]} p50={words[n // 2]} p90={words[int(n * 0.9)]} max={words[-1]}"
+        )
         tiny = sum(1 for w in words if w < 40)
         print(f"chunks under 40 words: {tiny} ({tiny / n:.0%})")
     print(f"wrote {CHUNKS_PATH}")

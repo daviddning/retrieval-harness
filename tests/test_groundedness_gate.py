@@ -13,7 +13,8 @@ import pytest
 
 from retrieval_harness.corpus import load_chunks
 from retrieval_harness.evaluation.runner import load_questions
-from retrieval_harness.generation import answerer, judge as judge_mod
+from retrieval_harness.generation import answerer
+from retrieval_harness.generation import judge as judge_mod
 from retrieval_harness.llm import _setting, chat
 from retrieval_harness.paths import REPO_ROOT
 from retrieval_harness.retrieval.bm25 import BM25Index
@@ -41,4 +42,6 @@ def test_false_confidence_gate() -> None:
 
     rate = answered / len(traps)
     limit = BASELINE["grounding"]["false_confidence_rate"] + TOL
-    assert rate <= limit, f"false-confidence {rate:.3f} > {limit:.3f} ({answered}/{len(traps)} traps answered)"
+    assert rate <= limit, (
+        f"false-confidence {rate:.3f} > {limit:.3f} ({answered}/{len(traps)} traps answered)"
+    )

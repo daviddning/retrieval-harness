@@ -1,8 +1,8 @@
 """Eyeball CLI for the two baselines.
 
-    python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run" -k 5
-    python -m retrieval_harness.retrieval dense "which flag makes kubectl apply do a dry run" -k 5
-    python -m retrieval_harness.retrieval dense --build
+python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run" -k 5
+python -m retrieval_harness.retrieval dense "which flag makes kubectl apply do a dry run" -k 5
+python -m retrieval_harness.retrieval dense --build
 """
 
 from __future__ import annotations
