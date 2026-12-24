@@ -1,0 +1,26 @@
+{
+ "name": "v1",
+ "questions_sha256": "34f18e37f462a8115c24c8dcbafd4503c62efdffab8623f232fd6e7dd50da09f",
+ "system": "bm25",
+ "retrieval": {
+  "answerable": {
+   "n": 90,
+   "recall@5": 0.867,
+   "mrr": 0.708,
+   "ndcg@10": 0.755
+  },
+  "multi_hop": {
+   "n": 30,
+   "recall@5": 0.65
+  },
+  "overall": {
+   "n": 120,
+   "recall@5": 0.812
+  }
+ },
+ "grounding": {
+  "n_answerable": 120,
+  "correct_rate": 0.908,
+  "false_confidence_rate": 0.0
+ }
+}
