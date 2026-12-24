@@ -13,6 +13,10 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
       - name: Install
         run: uv sync
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
       - name: Fetch + chunk the pinned snapshot
         run: |
           uv run python -m retrieval_harness.ingest.fetch
