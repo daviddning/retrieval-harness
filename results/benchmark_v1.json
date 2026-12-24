@@ -1,0 +1,57 @@
+{
+ "eval_file": "eval/questions.jsonl",
+ "eval_sha256": "34f18e37f462a8115c24c8dcbafd4503c62efdffab8623f232fd6e7dd50da09f",
+ "scored_questions": 120,
+ "scored_note": "90 answerable + 30 multi-hop; traps are not scored by retrieval metrics (need generation)",
+ "systems": {
+  "dense": {
+   "overall": {"n": 120, "recall@5": 0.688, "mrr": 0.554, "ndcg@10": 0.593},
+   "answerable": {"n": 90, "recall@5": 0.756, "mrr": 0.554, "ndcg@10": 0.625},
+   "multi_hop": {"n": 30, "recall@5": 0.483, "mrr": 0.553, "ndcg@10": 0.500},
+   "by_doc_type": {
+    "concepts": {"n": 25, "recall@5": 0.880, "mrr": 0.642, "ndcg@10": 0.712},
+    "tasks": {"n": 25, "recall@5": 0.720, "mrr": 0.486, "ndcg@10": 0.588},
+    "tutorials": {"n": 12, "recall@5": 0.750, "mrr": 0.478, "ndcg@10": 0.545},
+    "reference": {"n": 28, "recall@5": 0.679, "mrr": 0.569, "ndcg@10": 0.614}
+   }
+  },
+  "bm25": {
+   "overall": {"n": 120, "recall@5": 0.812, "mrr": 0.731, "ndcg@10": 0.731},
+   "answerable": {"n": 90, "recall@5": 0.867, "mrr": 0.708, "ndcg@10": 0.755},
+   "multi_hop": {"n": 30, "recall@5": 0.650, "mrr": 0.801, "ndcg@10": 0.660},
+   "by_doc_type": {
+    "concepts": {"n": 25, "recall@5": 0.920, "mrr": 0.761, "ndcg@10": 0.810},
+    "tasks": {"n": 25, "recall@5": 1.000, "mrr": 0.813, "ndcg@10": 0.860},
+    "tutorials": {"n": 12, "recall@5": 1.000, "mrr": 0.861, "ndcg@10": 0.897},
+    "reference": {"n": 28, "recall@5": 0.643, "mrr": 0.501, "ndcg@10": 0.553}
+   }
+  },
+  "hybrid": {
+   "overall": {"n": 120, "recall@5": 0.821, "mrr": 0.720, "ndcg@10": 0.729},
+   "answerable": {"n": 90, "recall@5": 0.878, "mrr": 0.704, "ndcg@10": 0.756},
+   "multi_hop": {"n": 30, "recall@5": 0.650, "mrr": 0.769, "ndcg@10": 0.649},
+   "by_doc_type": {
+    "concepts": {"n": 25, "recall@5": 0.920, "mrr": 0.793, "ndcg@10": 0.826},
+    "tasks": {"n": 25, "recall@5": 1.000, "mrr": 0.717, "ndcg@10": 0.789},
+    "tutorials": {"n": 12, "recall@5": 0.833, "mrr": 0.687, "ndcg@10": 0.762},
+    "reference": {"n": 28, "recall@5": 0.750, "mrr": 0.619, "ndcg@10": 0.660}
+   }
+  },
+  "rerank": {
+   "overall": {"n": 120, "recall@5": 0.796, "mrr": 0.681, "ndcg@10": 0.700},
+   "answerable": {"n": 90, "recall@5": 0.856, "mrr": 0.685, "ndcg@10": 0.738},
+   "multi_hop": {"n": 30, "recall@5": 0.617, "mrr": 0.668, "ndcg@10": 0.589},
+   "by_doc_type": {
+    "concepts": {"n": 25, "recall@5": 1.000, "mrr": 0.788, "ndcg@10": 0.840},
+    "tasks": {"n": 25, "recall@5": 1.000, "mrr": 0.825, "ndcg@10": 0.868},
+    "tutorials": {"n": 12, "recall@5": 0.667, "mrr": 0.429, "ndcg@10": 0.525},
+    "reference": {"n": 28, "recall@5": 0.679, "mrr": 0.579, "ndcg@10": 0.620}
+   }
+  }
+ },
+ "diagnostics": {
+  "hybrid_recall@50": 0.954,
+  "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "rerank_depth": 50
+ }
+}
