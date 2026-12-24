@@ -80,7 +80,10 @@ def cmd_judge(args: argparse.Namespace) -> int:
         q = qmap[row["id"]]
         msgs = judge_mod.build_judge_messages(row, q, by_id)
         raw = chat(msgs, json_mode=True, max_tokens=400)
-        return {**row, "verdict": judge_mod.parse_verdict(raw)}
+        verdict = judge_mod.parse_verdict(raw)
+        if verdict.get("_parse_error"):
+            raise RuntimeError(f"judge reply for {row['id']} did not parse as JSON: {raw[:200]!r}")
+        return {**row, "verdict": verdict}
 
     judged = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
