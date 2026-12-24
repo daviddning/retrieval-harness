@@ -1,0 +1,20 @@
+{
+ "n_items": 20,
+ "sampled_seed": 20261224,
+ "labeller": "Phos (assistant), blind to judge verdicts",
+ "correct": {
+  "n": 12,
+  "agree": 11,
+  "rate": 0.917
+ },
+ "refused": {
+  "n": 20,
+  "agree": 20,
+  "rate": 1.0
+ },
+ "overall": {
+  "n": 32,
+  "agree": 31,
+  "rate": 0.969
+ }
+}
