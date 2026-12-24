@@ -32,7 +32,7 @@ def stratum_of(doc: str) -> str | None:
         return "tasks"
     if doc.startswith("tutorials/"):
         return "tutorials"
-    if doc.startswith("reference/") or doc.startswith("setup/"):
+    if doc.startswith(("reference/", "setup/")):
         return "reference"
     return None
 

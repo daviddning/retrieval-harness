@@ -24,8 +24,7 @@ def _git(*args: str) -> str:
         ["git", *args],
         check=True,
         text=True,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        capture_output=True,
     )
     return out.stdout.strip()
 
