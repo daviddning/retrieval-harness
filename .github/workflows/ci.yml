@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - name: Install
+        run: uv sync
+      - name: Fetch + chunk the pinned snapshot
+        run: |
+          uv run python -m retrieval_harness.ingest.fetch
+          uv run python -m retrieval_harness.ingest.chunk
+      - name: Gate tests
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: uv run pytest -q
