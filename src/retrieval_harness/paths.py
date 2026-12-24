@@ -11,5 +11,6 @@ RAW_DIR = DATA_DIR / "raw"
 PROCESSED_DIR = DATA_DIR / "processed"
 MANIFEST_DIR = DATA_DIR / "manifests"
 INDEX_DIR = REPO_ROOT / "indexes"
+RUNS_DIR = REPO_ROOT / "runs"
 
 CHUNKS_PATH = PROCESSED_DIR / "chunks.jsonl"
