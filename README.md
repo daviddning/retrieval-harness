@@ -4,10 +4,10 @@ A retrieval + grounding evaluation harness over the Kubernetes documentation: a 
 150-question benchmark, four retrieval systems, a grounded answerer + LLM judge, and a
 CI gate that fails when quality drops.
 
-## Headline — frozen eval v1 (120 scored + 30 traps)
+## Headline — frozen eval v1 (90 answerable, 30 multi-hop, 30 traps)
 
-| system          | answerable recall@5 | answer correct | false-confidence |
-|-----------------|--------------------:|---------------:|-----------------:|
+| system          | recall@5 (answerable) | answer correct (120) | false-confidence (traps) |
+|-----------------|----------------------:|---------------------:|-------------------------:|
 | dense-only      | 0.756 | 0.825 | 0.067 |
 | BM25-only       | 0.867 | 0.908 | 0.000 |
 | hybrid (RRF)    | 0.878 | 0.950 | 0.067 |
@@ -33,12 +33,14 @@ CI gate that fails when quality drops.
 ## Run it
 
     uv sync
+    cp .env.example .env                                 # fill DEEPSEEK_API_KEY for generation
     uv run python -m retrieval_harness.ingest.fetch      # clones the pinned snapshot (needs git)
     uv run python -m retrieval_harness.ingest.chunk
     uv run python -m retrieval_harness.retrieval dense --build   # ~20 min CPU, cached in indexes/
 
+    uv run python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run"
     uv run python -m retrieval_harness.evaluation bm25           # dense | hybrid | rerank
-    uv run python -m retrieval_harness.generation answer --system hybrid   # needs DEEPSEEK_API_KEY
+    uv run python -m retrieval_harness.generation answer --system hybrid
     uv run python -m retrieval_harness.generation judge  --system hybrid
     uv run python -m retrieval_harness.generation report
 
