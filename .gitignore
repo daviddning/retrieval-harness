@@ -11,6 +11,11 @@ __pycache__/
 
 # secrets
 .env
+.env.*
+!.env.example
+
+# build output
+dist/
 
 # corpus + generated artifacts (regenerable from manifests)
 data/raw/
