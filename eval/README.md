@@ -19,6 +19,9 @@ Composition:
   reference 28. Balanced-ish allocation so every doc-type slice has usable n.
 - Fixed seed (20261223); the draw is recorded in `eval/sample.json`. Questions
   are written only from sampled chunks - no cherry-picking of easy pages.
+- A sampled chunk that cannot support a question (e.g. a "What's next" link list)
+  is skipped and replaced by the next reserve chunk of the same stratum
+  (`reserve` in `eval/sample.json`).
 
 
 ## Writing rules (bias controls)

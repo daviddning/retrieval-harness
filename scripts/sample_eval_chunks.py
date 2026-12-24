@@ -18,6 +18,7 @@ from retrieval_harness.corpus import load_chunks
 
 SEED = 20261223
 ALLOCATION = {"concepts": 25, "tasks": 25, "tutorials": 12, "reference": 28}
+RESERVE = {"concepts": 5, "tasks": 8, "tutorials": 4, "reference": 6}
 EXCLUDED_PREFIXES = ("contribute/", "doc-contributor-tools")
 EXCLUDED_DOCS = {"test"}
 
@@ -47,12 +48,17 @@ def main() -> None:
             pools[s].append(c["id"])
 
     rng = random.Random(SEED)
-    out = {"seed": SEED, "allocation": ALLOCATION, "sample": {}}
+    out = {"seed": SEED, "allocation": ALLOCATION, "sample": {}, "reserve": {}}
     for stratum, n in ALLOCATION.items():
         pool = sorted(pools[stratum])
         picked = sorted(rng.sample(pool, n))
         out["sample"][stratum] = picked
         print(f"{stratum:10s} pool {len(pool):5d} -> {len(picked)} picked")
+    # reserves: independent RNG per stratum so skips never disturb the main draw
+    for stratum, n_res in RESERVE.items():
+        rest = sorted(set(pools[stratum]) - set(out["sample"][stratum]))
+        out["reserve"][stratum] = sorted(random.Random(f"{SEED}:reserve:{stratum}").sample(rest, n_res))
+        print(f"{stratum:10s} reserve {n_res}")
 
     SAMPLE_PATH.parent.mkdir(parents=True, exist_ok=True)
     SAMPLE_PATH.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")

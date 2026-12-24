@@ -105,5 +105,38 @@
    "reference/setup-tools/kubeadm/generated/kubeadm_token/kubeadm_token_generate#0",
    "setup/production-environment/tools/kubeadm/install-kubeadm#3"
   ]
+ },
+ "reserve": {
+  "concepts": [
+   "concepts/configuration/manage-resources-containers#2",
+   "concepts/security/linux-kernel-security-constraints#3",
+   "concepts/workloads/autoscaling/horizontal-pod-autoscale#5",
+   "concepts/workloads/controllers/deployment#13",
+   "concepts/workloads/controllers/job#14"
+  ],
+  "tasks": [
+   "tasks/administer-cluster/manage-resources/cpu-default-namespace#0",
+   "tasks/administer-cluster/manage-resources/memory-constraint-namespace#1",
+   "tasks/administer-cluster/migrating-from-dockershim/troubleshooting-cni-plugin-related-errors#1",
+   "tasks/debug/debug-cluster/topology#0",
+   "tasks/debug/debug-cluster/topology#1",
+   "tasks/manage-kubernetes-objects/kustomization#2",
+   "tasks/run-application/run-replicated-stateful-application#7",
+   "tasks/tools/install-kubectl-linux#2"
+  ],
+  "tutorials": [
+   "tutorials/kubernetes-basics/update/update-intro#1",
+   "tutorials/security/cluster-level-pss#1",
+   "tutorials/stateful-application/basic-stateful-set#3",
+   "tutorials/stateful-application/zookeeper#1"
+  ],
+  "reference": [
+   "reference/access-authn-authz/kubelet-authn-authz#0",
+   "reference/kubernetes-api/coordination/lease-v1#5",
+   "reference/kubernetes-api/flowcontrol/flow-schema-v1#6",
+   "reference/kubernetes-api/networking/ip-address-v1#8",
+   "reference/kubernetes-api/rbac/cluster-role-binding-v1#0",
+   "reference/setup-tools/kubeadm/generated/kubeadm_init/kubeadm_init_phase_certs_etcd-server#0"
+  ]
  }
 }
