@@ -1,0 +1,65 @@
+{
+ "eval_file": "eval/questions.jsonl",
+ "eval_sha256": "34f18e37f462a8115c24c8dcbafd4503c62efdffab8623f232fd6e7dd50da09f",
+ "answerer_model": "deepseek-flash",
+ "judge_model": "deepseek-flash",
+ "k_passages": 5,
+ "systems": {
+  "bm25": {
+   "n_answerable": 120,
+   "correct_rate": 0.9083333333333333,
+   "faithful_rate": 1.0,
+   "citation_ok_rate": 1.0,
+   "refused_rate": 0.075,
+   "n_traps": 30,
+   "false_confidence_rate": 0.0
+  },
+  "dense": {
+   "n_answerable": 120,
+   "correct_rate": 0.825,
+   "faithful_rate": 1.0,
+   "citation_ok_rate": 1.0,
+   "refused_rate": 0.125,
+   "n_traps": 30,
+   "false_confidence_rate": 0.06666666666666667
+  },
+  "hybrid": {
+   "n_answerable": 120,
+   "correct_rate": 0.95,
+   "faithful_rate": 1.0,
+   "citation_ok_rate": 1.0,
+   "refused_rate": 0.03333333333333333,
+   "n_traps": 30,
+   "false_confidence_rate": 0.06666666666666667
+  },
+  "rerank": {
+   "n_answerable": 120,
+   "correct_rate": 0.8916666666666667,
+   "faithful_rate": 1.0,
+   "citation_ok_rate": 1.0,
+   "refused_rate": 0.075,
+   "n_traps": 30,
+   "false_confidence_rate": 0.03333333333333333
+  }
+ },
+ "judge_validation": {
+  "n_items": 20,
+  "sampled_seed": 20261224,
+  "labeller": "Phos (assistant), blind to judge verdicts",
+  "correct": {
+   "n": 12,
+   "agree": 11,
+   "rate": 0.917
+  },
+  "refused": {
+   "n": 20,
+   "agree": 20,
+   "rate": 1.0
+  },
+  "overall": {
+   "n": 32,
+   "agree": 31,
+   "rate": 0.969
+  }
+ }
+}
