@@ -1,9 +1,11 @@
-# retrieval-harness — project log and mini-paper notes
+# RetriEval — project log and mini-paper notes
 
-Last updated: 2026-12-23
-Repo: https://github.com/daviddning/retrieval-harness (public)
-Local checkout: C:\Users\david\retrieval-harness
-Branch: main · HEAD c66d300 · 46 commits · 11 commits ahead of origin/main (not pushed yet)
+Last updated: 2026-12-26
+Repo: https://github.com/daviddning/retrieveval (public)
+Local checkout: C:\Users\david\retrieveval
+Branch: main · 48 commits · pushed (2026-12-26)
+Renamed 2026-12-26: retrieval-harness -> RetriEval (repo `retrieveval`, package
+`retrieval_harness` -> `retrieveval`). GitHub redirects the old repo URL.
 
 README.md is the barebones user-facing file. This document is the long-form record:
 what was built, why, how each number was produced, and what is left. Written so the
@@ -71,7 +73,7 @@ Why this corpus (decision rationale, recorded at planning time):
 
 ---
 
-## 3. Ingest and chunking (`src/retrieval_harness/ingest/`)
+## 3. Ingest and chunking (`src/retrieveval/ingest/`)
 
 fetch.py: clones the repo at the pinned tag (shallow, sparse), checks HEAD == pin,
 idempotent if the clone already sits at the commit. Output: `data/raw/kubernetes-website`
@@ -205,7 +207,7 @@ multi-hop -> renumbered slices -> frozen (`c74e21b`), checksum written to eval/R
 
 ---
 
-## 6. Grounded answerer and LLM judge (`src/retrieval_harness/generation/`)
+## 6. Grounded answerer and LLM judge (`src/retrieveval/generation/`)
 
 LLM client: `llm.py` — hand-rolled OpenAI-compatible chat-completions client over
 urllib (no SDK). Model default `deepseek-flash`, base URL default
@@ -345,12 +347,12 @@ values: dense correct 0.825, bm25 0.90833, hybrid 0.95, rerank 0.89167.)
 ## 9. Engineering and reproducibility
 
 Stack: Python 3.12 (`.python-version`), uv for env/deps (`uv.lock` committed),
-hatchling build backend, package `retrieval_harness` under `src/`.
+hatchling build backend, package `retrieveval` under `src/`.
 Dependencies: pyyaml, sentence-transformers, faiss-cpu, pytest (dev), ruff (dev).
 
 Package layout:
 
-  src/retrieval_harness/
+  src/retrieveval/
     ingest/      fetch.py, chunk.py
     retrieval/   bm25.py, dense.py, hybrid.py, rerank.py, __main__.py (eyeball CLI)
     evaluation/  metrics.py, runner.py, __main__.py (benchmark CLI)
@@ -369,14 +371,14 @@ Package layout:
 
 CLI:
 
-  uv run python -m retrieval_harness.ingest.fetch
-  uv run python -m retrieval_harness.ingest.chunk
-  uv run python -m retrieval_harness.retrieval dense --build
-  uv run python -m retrieval_harness.retrieval bm25 "query" -k 5    # eyeball CLI
-  uv run python -m retrieval_harness.evaluation bm25                # bm25|dense|hybrid|rerank
-  uv run python -m retrieval_harness.generation answer --system hybrid
-  uv run python -m retrieval_harness.generation judge  --system hybrid
-  uv run python -m retrieval_harness.generation report
+  uv run python -m retrieveval.ingest.fetch
+  uv run python -m retrieveval.ingest.chunk
+  uv run python -m retrieveval.retrieval dense --build
+  uv run python -m retrieveval.retrieval bm25 "query" -k 5    # eyeball CLI
+  uv run python -m retrieveval.evaluation bm25                # bm25|dense|hybrid|rerank
+  uv run python -m retrieveval.generation answer --system hybrid
+  uv run python -m retrieveval.generation judge  --system hybrid
+  uv run python -m retrieveval.generation report
   uv run pytest -q
 
 CI gate (tests/) — what is pinned and how:

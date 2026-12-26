@@ -1,8 +1,8 @@
 """Eyeball CLI for the retrieval systems (bm25 and dense).
 
-python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run" -k 5
-python -m retrieval_harness.retrieval dense "which flag makes kubectl apply do a dry run" -k 5
-python -m retrieval_harness.retrieval dense --build
+python -m retrieveval.retrieval bm25 "which flag makes kubectl apply do a dry run" -k 5
+python -m retrieveval.retrieval dense "which flag makes kubectl apply do a dry run" -k 5
+python -m retrieveval.retrieval dense --build
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ def _print_hits(system: str, query: str, hits, by_id: dict, k: int) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="python -m retrieval_harness.retrieval")
+    parser = argparse.ArgumentParser(prog="python -m retrieveval.retrieval")
     sub = parser.add_subparsers(dest="system", required=True)
 
     p = sub.add_parser("bm25", help="keyword baseline")

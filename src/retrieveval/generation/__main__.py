@@ -1,8 +1,8 @@
 """Generation evaluation CLI: answer -> judge -> report.
 
-python -m retrieval_harness.generation answer --system hybrid
-python -m retrieval_harness.generation judge --system hybrid
-python -m retrieval_harness.generation report
+python -m retrieveval.generation answer --system hybrid
+python -m retrieveval.generation judge --system hybrid
+python -m retrieveval.generation report
 """
 
 from __future__ import annotations
@@ -127,7 +127,7 @@ def cmd_report(args: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="python -m retrieval_harness.generation")
+    parser = argparse.ArgumentParser(prog="python -m retrieveval.generation")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("answer")

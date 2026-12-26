@@ -11,13 +11,13 @@ import json
 
 import pytest
 
-from retrieval_harness.corpus import load_chunks
-from retrieval_harness.evaluation.runner import load_questions
-from retrieval_harness.generation import answerer
-from retrieval_harness.generation import judge as judge_mod
-from retrieval_harness.llm import _setting, chat
-from retrieval_harness.paths import REPO_ROOT
-from retrieval_harness.retrieval.bm25 import BM25Index
+from retrieveval.corpus import load_chunks
+from retrieveval.evaluation.runner import load_questions
+from retrieveval.generation import answerer
+from retrieveval.generation import judge as judge_mod
+from retrieveval.llm import _setting, chat
+from retrieveval.paths import REPO_ROOT
+from retrieveval.retrieval.bm25 import BM25Index
 
 BASELINE = json.loads((REPO_ROOT / "eval" / "baselines" / "v1.json").read_text(encoding="utf-8"))
 TOL = 0.04  # allows one answered trap out of 30 (0.033)

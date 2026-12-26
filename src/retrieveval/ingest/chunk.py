@@ -413,7 +413,7 @@ def main() -> int:
     docs_root = SNAPSHOT_DIR / DOCS_SUBDIR
     if not docs_root.is_dir():
         print(f"snapshot not found: {docs_root}", file=sys.stderr)
-        print("run: uv run python -m retrieval_harness.ingest.fetch", file=sys.stderr)
+        print("run: uv run python -m retrieveval.ingest.fetch", file=sys.stderr)
         return 1
 
     md_files = sorted(docs_root.rglob("*.md"), key=lambda p: p.relative_to(docs_root).as_posix())

@@ -14,7 +14,7 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
-from retrieval_harness.corpus import load_chunks
+from retrieveval.corpus import load_chunks
 
 SEED = 20261223
 ALLOCATION = {"concepts": 25, "tasks": 25, "tutorials": 12, "reference": 28}

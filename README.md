@@ -1,4 +1,4 @@
-# retrieval-harness
+# RetriEval
 
 A retrieval + grounding evaluation harness over the Kubernetes documentation: a frozen
 150-question benchmark, four retrieval systems, a grounded answerer + LLM judge, and a
@@ -20,7 +20,7 @@ CI gate that fails when quality drops.
 
 ## Layout
 
-    src/retrieval_harness/
+    src/retrieveval/
       ingest/       fetch.py (pinned snapshot) · chunk.py (section-aware chunks)
       retrieval/    bm25 · dense (bge-small-en-v1.5 + FAISS) · hybrid (RRF) · rerank (cross-encoder)
       evaluation/   metrics (recall@k, MRR, nDCG@k) + benchmark CLI
@@ -34,15 +34,15 @@ CI gate that fails when quality drops.
 
     uv sync
     cp .env.example .env                                 # fill DEEPSEEK_API_KEY for generation
-    uv run python -m retrieval_harness.ingest.fetch      # clones the pinned snapshot (needs git)
-    uv run python -m retrieval_harness.ingest.chunk
-    uv run python -m retrieval_harness.retrieval dense --build   # ~20 min CPU, cached in indexes/
+    uv run python -m retrieveval.ingest.fetch      # clones the pinned snapshot (needs git)
+    uv run python -m retrieveval.ingest.chunk
+    uv run python -m retrieveval.retrieval dense --build   # ~20 min CPU, cached in indexes/
 
-    uv run python -m retrieval_harness.retrieval bm25 "which flag makes kubectl apply do a dry run"
-    uv run python -m retrieval_harness.evaluation bm25           # dense | hybrid | rerank
-    uv run python -m retrieval_harness.generation answer --system hybrid
-    uv run python -m retrieval_harness.generation judge  --system hybrid
-    uv run python -m retrieval_harness.generation report
+    uv run python -m retrieveval.retrieval bm25 "which flag makes kubectl apply do a dry run"
+    uv run python -m retrieveval.evaluation bm25           # dense | hybrid | rerank
+    uv run python -m retrieveval.generation answer --system hybrid
+    uv run python -m retrieveval.generation judge  --system hybrid
+    uv run python -m retrieveval.generation report
 
     uv run pytest -q
 

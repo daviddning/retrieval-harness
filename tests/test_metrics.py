@@ -6,7 +6,7 @@ import math
 
 import pytest
 
-from retrieval_harness.evaluation.metrics import mrr, ndcg_at_k, recall_at_k
+from retrieveval.evaluation.metrics import mrr, ndcg_at_k, recall_at_k
 
 
 def test_recall_at_k() -> None:

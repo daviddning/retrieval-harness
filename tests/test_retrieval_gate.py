@@ -10,10 +10,10 @@ from __future__ import annotations
 import hashlib
 import json
 
-from retrieval_harness.corpus import load_chunks
-from retrieval_harness.evaluation.runner import load_questions, score, summarize
-from retrieval_harness.paths import REPO_ROOT
-from retrieval_harness.retrieval.bm25 import BM25Index
+from retrieveval.corpus import load_chunks
+from retrieveval.evaluation.runner import load_questions, score, summarize
+from retrieveval.paths import REPO_ROOT
+from retrieveval.retrieval.bm25 import BM25Index
 
 BASELINE = json.loads((REPO_ROOT / "eval" / "baselines" / "v1.json").read_text(encoding="utf-8"))
 EPS = 0.005  # tolerance for a pinned metric
